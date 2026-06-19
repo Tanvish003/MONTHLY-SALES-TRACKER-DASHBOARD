@@ -1,0 +1,229 @@
+YearMonth,ProductName,ProductCategory,UnitsSold,Revenue
+2023-01,27in Monitor,Electronics,60,11972.87
+2023-01,Air Fryer,Home & Kitchen,141,10956.210000000001
+2023-01,Bluetooth Speaker,Electronics,127,6294.17
+2023-01,Coffee Maker,Home & Kitchen,102,5139.2
+2023-01,Desk Lamp,Furniture,87,2728.12
+2023-01,Mechanical Keyboard,Electronics,112,7708.88
+2023-01,Notebook Pack,Office Supplies,42,409.65
+2023-01,Office Chair,Furniture,124,18657.1
+2023-01,Printer Paper (Ream),Office Supplies,47,257.69
+2023-01,Standing Desk,Furniture,72,17270.26
+2023-01,Stapler,Office Supplies,57,415.84000000000003
+2023-01,Wireless Mouse,Electronics,10,294.95
+2023-02,27in Monitor,Electronics,61,12025.52
+2023-02,Air Fryer,Home & Kitchen,83,7083.96
+2023-02,Bluetooth Speaker,Electronics,92,4817.68
+2023-02,Coffee Maker,Home & Kitchen,90,4206.34
+2023-02,Desk Lamp,Furniture,68,1854.5
+2023-02,Mechanical Keyboard,Electronics,106,6847.2
+2023-02,Notebook Pack,Office Supplies,52,491.21
+2023-02,Office Chair,Furniture,145,21489.21
+2023-02,Printer Paper (Ream),Office Supplies,38,178.07
+2023-02,Standing Desk,Furniture,84,21490.04
+2023-02,Stapler,Office Supplies,58,447.07
+2023-02,Wireless Mouse,Electronics,32,787.5699999999999
+2023-03,27in Monitor,Electronics,107,20448.41
+2023-03,Air Fryer,Home & Kitchen,175,14012.6
+2023-03,Bluetooth Speaker,Electronics,116,6222.74
+2023-03,Coffee Maker,Home & Kitchen,136,7243.59
+2023-03,Desk Lamp,Furniture,129,3642.89
+2023-03,Mechanical Keyboard,Electronics,148,9529.43
+2023-03,Notebook Pack,Office Supplies,107,1106.8
+2023-03,Office Chair,Furniture,165,23811.03
+2023-03,Printer Paper (Ream),Office Supplies,50,286.98
+2023-03,Standing Desk,Furniture,92,23588.22
+2023-03,Stapler,Office Supplies,122,934.5
+2023-03,Wireless Mouse,Electronics,45,1240.68
+2023-04,27in Monitor,Electronics,109,21248.22
+2023-04,Air Fryer,Home & Kitchen,112,9333.49
+2023-04,Bluetooth Speaker,Electronics,130,6464.56
+2023-04,Coffee Maker,Home & Kitchen,99,4874.83
+2023-04,Desk Lamp,Furniture,129,3915.71
+2023-04,Mechanical Keyboard,Electronics,109,6761.53
+2023-04,Notebook Pack,Office Supplies,109,1178.94
+2023-04,Office Chair,Furniture,210,30577.14
+2023-04,Printer Paper (Ream),Office Supplies,63,325.71
+2023-04,Standing Desk,Furniture,123,31303.36
+2023-04,Stapler,Office Supplies,93,760.97
+2023-04,Wireless Mouse,Electronics,50,1251.78
+2023-05,27in Monitor,Electronics,92,18117.41
+2023-05,Air Fryer,Home & Kitchen,151,12862.27
+2023-05,Bluetooth Speaker,Electronics,156,8479.0
+2023-05,Coffee Maker,Home & Kitchen,129,6301.12
+2023-05,Desk Lamp,Furniture,89,2485.24
+2023-05,Mechanical Keyboard,Electronics,125,8125.95
+2023-05,Notebook Pack,Office Supplies,113,1039.99
+2023-05,Office Chair,Furniture,228,34624.41
+2023-05,Printer Paper (Ream),Office Supplies,30,150.25
+2023-05,Standing Desk,Furniture,106,26114.04
+2023-05,Stapler,Office Supplies,77,594.52
+2023-05,Wireless Mouse,Electronics,59,1450.15
+2023-06,27in Monitor,Electronics,96,19282.38
+2023-06,Air Fryer,Home & Kitchen,128,10908.25
+2023-06,Bluetooth Speaker,Electronics,109,5526.31
+2023-06,Coffee Maker,Home & Kitchen,93,4351.35
+2023-06,Desk Lamp,Furniture,103,2710.38
+2023-06,Mechanical Keyboard,Electronics,127,7919.26
+2023-06,Notebook Pack,Office Supplies,137,1309.94
+2023-06,Office Chair,Furniture,175,25381.92
+2023-06,Printer Paper (Ream),Office Supplies,48,234.57
+2023-06,Standing Desk,Furniture,92,24417.329999999998
+2023-06,Stapler,Office Supplies,47,353.42
+2023-06,Wireless Mouse,Electronics,39,1006.0
+2023-07,27in Monitor,Electronics,68,13606.19
+2023-07,Air Fryer,Home & Kitchen,140,11751.05
+2023-07,Bluetooth Speaker,Electronics,117,6423.99
+2023-07,Coffee Maker,Home & Kitchen,132,6720.42
+2023-07,Desk Lamp,Furniture,58,1693.69
+2023-07,Mechanical Keyboard,Electronics,135,8985.66
+2023-07,Notebook Pack,Office Supplies,77,730.22
+2023-07,Office Chair,Furniture,159,24870.09
+2023-07,Printer Paper (Ream),Office Supplies,36,199.97
+2023-07,Standing Desk,Furniture,72,17888.66
+2023-07,Stapler,Office Supplies,69,470.71
+2023-07,Wireless Mouse,Electronics,48,1216.59
+2023-08,27in Monitor,Electronics,78,15909.34
+2023-08,Air Fryer,Home & Kitchen,159,12854.73
+2023-08,Bluetooth Speaker,Electronics,135,7260.66
+2023-08,Coffee Maker,Home & Kitchen,90,4611.63
+2023-08,Desk Lamp,Furniture,81,2340.21
+2023-08,Mechanical Keyboard,Electronics,112,7117.0
+2023-08,Notebook Pack,Office Supplies,113,1064.51
+2023-08,Office Chair,Furniture,151,23007.78
+2023-08,Printer Paper (Ream),Office Supplies,33,184.77
+2023-08,Standing Desk,Furniture,103,26468.71
+2023-08,Stapler,Office Supplies,75,648.27
+2023-08,Wireless Mouse,Electronics,50,1364.45
+2023-09,27in Monitor,Electronics,100,19392.87
+2023-09,Air Fryer,Home & Kitchen,155,12860.61
+2023-09,Bluetooth Speaker,Electronics,129,6600.15
+2023-09,Coffee Maker,Home & Kitchen,128,6658.47
+2023-09,Desk Lamp,Furniture,144,4261.06
+2023-09,Mechanical Keyboard,Electronics,152,10645.96
+2023-09,Notebook Pack,Office Supplies,137,1327.54
+2023-09,Office Chair,Furniture,160,23931.09
+2023-09,Printer Paper (Ream),Office Supplies,39,230.1
+2023-09,Standing Desk,Furniture,95,22993.22
+2023-09,Stapler,Office Supplies,106,816.51
+2023-09,Wireless Mouse,Electronics,44,1072.15
+2023-10,27in Monitor,Electronics,67,13083.039999999999
+2023-10,Air Fryer,Home & Kitchen,109,9027.08
+2023-10,Bluetooth Speaker,Electronics,155,7916.07
+2023-10,Coffee Maker,Home & Kitchen,119,6684.91
+2023-10,Desk Lamp,Furniture,95,2918.7999999999997
+2023-10,Mechanical Keyboard,Electronics,144,9457.98
+2023-10,Notebook Pack,Office Supplies,119,1232.72
+2023-10,Office Chair,Furniture,147,22182.99
+2023-10,Printer Paper (Ream),Office Supplies,53,285.5
+2023-10,Standing Desk,Furniture,92,24731.45
+2023-10,Stapler,Office Supplies,79,655.58
+2023-10,Wireless Mouse,Electronics,63,1645.47
+2023-11,27in Monitor,Electronics,142,27779.07
+2023-11,Air Fryer,Home & Kitchen,195,16072.01
+2023-11,Bluetooth Speaker,Electronics,184,9527.35
+2023-11,Coffee Maker,Home & Kitchen,198,9997.38
+2023-11,Desk Lamp,Furniture,124,3786.99
+2023-11,Mechanical Keyboard,Electronics,191,12611.48
+2023-11,Notebook Pack,Office Supplies,171,1696.77
+2023-11,Office Chair,Furniture,266,40936.09
+2023-11,Printer Paper (Ream),Office Supplies,33,192.25
+2023-11,Standing Desk,Furniture,157,39992.27
+2023-11,Stapler,Office Supplies,90,661.75
+2023-11,Wireless Mouse,Electronics,76,1994.62
+2023-12,27in Monitor,Electronics,148,28702.82
+2023-12,Air Fryer,Home & Kitchen,206,17562.01
+2023-12,Bluetooth Speaker,Electronics,174,8926.54
+2023-12,Coffee Maker,Home & Kitchen,199,10013.54
+2023-12,Desk Lamp,Furniture,188,5211.38
+2023-12,Mechanical Keyboard,Electronics,238,15099.08
+2023-12,Notebook Pack,Office Supplies,137,1315.3700000000001
+2023-12,Office Chair,Furniture,345,50579.59
+2023-12,Printer Paper (Ream),Office Supplies,52,302.52
+2023-12,Standing Desk,Furniture,172,48033.2
+2023-12,Stapler,Office Supplies,167,1332.5
+2023-12,Wireless Mouse,Electronics,80,2092.16
+2024-01,27in Monitor,Electronics,89,18122.41
+2024-01,Air Fryer,Home & Kitchen,121,9749.86
+2024-01,Bluetooth Speaker,Electronics,94,4836.47
+2024-01,Coffee Maker,Home & Kitchen,98,4814.42
+2024-01,Desk Lamp,Furniture,118,3516.39
+2024-01,Mechanical Keyboard,Electronics,101,6720.05
+2024-01,Notebook Pack,Office Supplies,90,850.21
+2024-01,Office Chair,Furniture,139,22499.11
+2024-01,Printer Paper (Ream),Office Supplies,20,80.59
+2024-01,Standing Desk,Furniture,67,16937.39
+2024-01,Stapler,Office Supplies,78,605.5
+2024-01,Wireless Mouse,Electronics,33,900.26
+2024-02,27in Monitor,Electronics,79,15465.7
+2024-02,Air Fryer,Home & Kitchen,102,7905.7
+2024-02,Bluetooth Speaker,Electronics,76,3897.62
+2024-02,Coffee Maker,Home & Kitchen,133,5747.9800000000005
+2024-02,Desk Lamp,Furniture,52,1359.83
+2024-02,Mechanical Keyboard,Electronics,128,8418.7
+2024-02,Notebook Pack,Office Supplies,78,784.55
+2024-02,Office Chair,Furniture,137,20355.47
+2024-02,Printer Paper (Ream),Office Supplies,24,120.77
+2024-02,Standing Desk,Furniture,83,20648.27
+2024-02,Stapler,Office Supplies,66,559.46
+2024-02,Wireless Mouse,Electronics,35,785.49
+2024-03,27in Monitor,Electronics,88,16832.89
+2024-03,Air Fryer,Home & Kitchen,121,9648.93
+2024-03,Bluetooth Speaker,Electronics,112,5703.05
+2024-03,Coffee Maker,Home & Kitchen,142,7038.08
+2024-03,Desk Lamp,Furniture,103,3097.05
+2024-03,Mechanical Keyboard,Electronics,123,8062.51
+2024-03,Notebook Pack,Office Supplies,113,1192.31
+2024-03,Office Chair,Furniture,173,26104.75
+2024-03,Printer Paper (Ream),Office Supplies,21,133.76
+2024-03,Standing Desk,Furniture,113,29233.96
+2024-03,Stapler,Office Supplies,71,583.63
+2024-03,Wireless Mouse,Electronics,35,902.85
+2024-04,27in Monitor,Electronics,82,15296.92
+2024-04,Air Fryer,Home & Kitchen,157,13075.9
+2024-04,Bluetooth Speaker,Electronics,146,7689.79
+2024-04,Coffee Maker,Home & Kitchen,131,7630.38
+2024-04,Desk Lamp,Furniture,89,2404.62
+2024-04,Mechanical Keyboard,Electronics,144,10004.43
+2024-04,Notebook Pack,Office Supplies,142,1285.78
+2024-04,Office Chair,Furniture,171,26343.66
+2024-04,Printer Paper (Ream),Office Supplies,44,244.37
+2024-04,Standing Desk,Furniture,85,21118.07
+2024-04,Stapler,Office Supplies,68,519.75
+2024-04,Wireless Mouse,Electronics,38,1003.12
+2024-05,27in Monitor,Electronics,100,20479.62
+2024-05,Air Fryer,Home & Kitchen,120,11213.65
+2024-05,Bluetooth Speaker,Electronics,145,7186.94
+2024-05,Coffee Maker,Home & Kitchen,179,9501.56
+2024-05,Desk Lamp,Furniture,99,3013.95
+2024-05,Mechanical Keyboard,Electronics,132,8188.9
+2024-05,Notebook Pack,Office Supplies,106,1025.31
+2024-05,Office Chair,Furniture,173,25614.64
+2024-05,Printer Paper (Ream),Office Supplies,41,199.1
+2024-05,Standing Desk,Furniture,70,16272.28
+2024-05,Stapler,Office Supplies,102,749.68
+2024-05,Wireless Mouse,Electronics,81,1973.9
+2024-06,27in Monitor,Electronics,82,16490.03
+2024-06,Air Fryer,Home & Kitchen,128,11003.28
+2024-06,Bluetooth Speaker,Electronics,96,4811.9
+2024-06,Coffee Maker,Home & Kitchen,137,6864.48
+2024-06,Desk Lamp,Furniture,70,2065.37
+2024-06,Mechanical Keyboard,Electronics,108,7039.93
+2024-06,Notebook Pack,Office Supplies,101,1036.8
+2024-06,Office Chair,Furniture,148,21463.07
+2024-06,Printer Paper (Ream),Office Supplies,30,167.89000000000001
+2024-06,Standing Desk,Furniture,81,21827.97
+2024-06,Stapler,Office Supplies,83,627.04
+2024-06,Wireless Mouse,Electronics,47,1247.56
+2024-07,27in Monitor,Electronics,135,25823.66
+2024-07,Air Fryer,Home & Kitchen,59,5389.95
+2024-07,Bluetooth Speaker,Electronics,86,4808.45
+2024-07,Coffee Maker,Home & Kitchen,55,2791.85
+2024-07,Desk Lamp,Furniture,146,4160.65
+2024-07,Mechanical Keyboard,Electronics,69,4485.25
+2024-07,Notebook Pack,Office Supplies,111,984.04
+2024-07,Office Chair,Furniture,46,6829.68
+2024-07,Printer Paper (Ream),Office Supplies,73,361.15000000000003
+2024-07,Standing Desk,Furniture,122,33059.81
+2024-07,Stapler,Office Supplies,120,965.12
+2024-07,Wireless Mouse,Electronics,36,834.55

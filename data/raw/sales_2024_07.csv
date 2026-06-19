@@ -1,0 +1,467 @@
+OrderID,OrderDate,Region,ProductCategory,ProductName,SalesRep,Quantity,UnitPrice,DiscountPct,Revenue
+930361,2024-07-09,South,Electronics,Wireless Mouse,Sarah Harris,1,29.74,0.0,29.74
+930362,2024-07-06,West,Electronics,Wireless Mouse,Jennifer Martin,1,29.81,0.1,26.83
+930363,2024-07-09,South,Electronics,Wireless Mouse,Sarah Harris,1,29.11,0.0,29.11
+930364,2024-07-30,Central,Electronics,Wireless Mouse,Steven Kramer,1,24.89,0.0,24.89
+930365,2024-07-30,Central,Electronics,Wireless Mouse,Isaiah Carter,1,20.15,0.0,20.15
+930366,2024-07-28,Central,Electronics,Wireless Mouse,Steven Kramer,5,18.16,0.1,81.72
+930367,2024-07-16,East,Electronics,Wireless Mouse,Steven Kramer,1,29.1,0.0,29.1
+930368,2024-07-16,East,Electronics,Wireless Mouse,Patrick Torres,2,27.7,0.0,55.4
+930369,2024-07-21,South,Electronics,Wireless Mouse,Sarah Harris,1,29.03,0.0,29.03
+930370,2024-07-21,East,Electronics,Wireless Mouse,Sabrina Larsen,2,21.76,0.0,43.52
+930371,2024-07-05,East,Electronics,Wireless Mouse,Nathan Brooks,2,29.89,0.0,59.78
+930372,2024-07-14,South,Electronics,Wireless Mouse,Patrick Torres,1,32.38,0.0,32.38
+930373,2024-07-14,West,Electronics,Wireless Mouse,Steven Kramer,5,21.28,0.0,106.4
+930374,2024-07-10,South,Electronics,Wireless Mouse,Steven Kramer,2,19.68,0.0,39.36
+930375,2024-07-11,East,Electronics,Wireless Mouse,Isaiah Carter,4,22.71,0.15,77.21
+930376,2024-07-11,South,Electronics,Wireless Mouse,Monica Ward,2,34.8,0.0,69.6
+930377,2024-07-20,Central,Electronics,Wireless Mouse,Monica Ward,1,19.66,0.0,19.66
+930378,2024-07-28,East,Electronics,Wireless Mouse,Steven Kramer,2,19.84,0.0,39.68
+930379,2024-07-01,Central,Electronics,Wireless Mouse,Joshua Molina,1,24.7,0.15,20.99
+930380,2024-07-31,South,Electronics,Mechanical Keyboard,Nathan Brooks,1,46.27,0.0,46.27
+930381,2024-07-29,East,Electronics,Mechanical Keyboard,Jennifer Martin,1,70.17,0.0,70.17
+930382,2024-07-05,North,Electronics,Mechanical Keyboard,Jennifer Martin,2,54.12,0.0,108.24
+930383,2024-07-28,West,Electronics,Mechanical Keyboard,Joshua Molina,3,50.34,0.15,128.37
+930384,2024-07-15,East,Electronics,Mechanical Keyboard,Nathan Brooks,5,80.76,0.0,403.8
+930385,2024-07-20,South,Electronics,Mechanical Keyboard,Steven Ramsey,2,50.58,0.0,101.16
+930386,2024-07-11,East,Electronics,Mechanical Keyboard,Nathan Brooks,2,74.41,0.0,148.82
+930387,2024-07-18,West,Electronics,Mechanical Keyboard,Angelica Castro,1,63.77,0.05,60.58
+930388,2024-07-30,West,Electronics,Mechanical Keyboard,Patrick Torres,1,48.45,0.0,48.45
+930389,2024-07-17,North,Electronics,Mechanical Keyboard,John Herman,1,57.77,0.0,57.77
+930390,2024-07-23,West,Electronics,Mechanical Keyboard,Isaiah Carter,3,49.87,0.0,149.61
+930391,2024-07-23,North,Electronics,Mechanical Keyboard,Paul Clark,3,55.36,0.0,166.08
+930392,2024-07-20,West,Electronics,Mechanical Keyboard,Sabrina Larsen,2,68.77,0.0,137.54
+930393,2024-07-02,South,Electronics,Mechanical Keyboard,Jennifer Martin,2,59.56,0.0,119.12
+930394,2024-07-11,South,Electronics,Mechanical Keyboard,Angelica Castro,1,56.36,0.0,56.36
+930395,2024-07-07,West,Electronics,Mechanical Keyboard,Steven Kramer,3,45.88,0.0,137.64
+930396,2024-07-05,West,Electronics,Mechanical Keyboard,Patrick Torres,3,69.5,0.0,208.5
+930397,2024-07-29,Central,Electronics,Mechanical Keyboard,Monica Ward,2,73.77,0.0,147.54
+930398,2024-07-19,East,Electronics,Mechanical Keyboard,Monica Ward,4,73.23,0.0,292.92
+930399,2024-07-21,West,Electronics,Mechanical Keyboard,Sabrina Larsen,4,78.55,0.05,298.49
+930400,2024-07-31,Central,Electronics,Mechanical Keyboard,Isaiah Carter,1,80.29,0.0,80.29
+930401,2024-07-05,East,Electronics,Mechanical Keyboard,Steven Ramsey,2,46.34,0.1,83.41
+930402,2024-07-24,West,Electronics,Mechanical Keyboard,Amber Dillon,2,85.56,0.0,171.12
+930403,2024-07-09,West,Electronics,Mechanical Keyboard,Steven Kramer,2,71.81,0.0,143.62
+930404,2024-07-05,East,Electronics,Mechanical Keyboard,Isaiah Carter,1,89.25,0.0,89.25
+930405,2024-07-19,North,Electronics,Mechanical Keyboard,Steven Kramer,2,82.03,0.0,164.06
+930406,2024-07-28,West,Electronics,Mechanical Keyboard,Patrick Torres,1,67.92,0.0,67.92
+930407,2024-07-29,North,Electronics,Mechanical Keyboard,Steven Ramsey,1,48.45,0.05,46.03
+930408,2024-07-04,Central,Electronics,Mechanical Keyboard,Monica Ward,1,70.05,0.0,70.05
+930409,2024-07-13,East,Electronics,Mechanical Keyboard,Steven Ramsey,4,57.92,0.0,231.68
+930410,2024-07-13,West,Electronics,Mechanical Keyboard,Paul Clark,4,82.16,0.05,312.21
+930411,2024-07-25,West,Electronics,Mechanical Keyboard,Sarah Harris,2,69.09,0.0,138.18
+930412,2024-07-23,East,Electronics,27in Monitor,Monica Ward,4,218.07,0.05,828.67
+930413,2024-07-08,South,Electronics,27in Monitor,Jennifer Martin,5,253.5,0.0,1267.5
+930414,2024-07-23,East,Electronics,27in Monitor,Patrick Torres,1,184.29,0.1,165.86
+930415,2024-07-24,West,Electronics,27in Monitor,Monica Ward,3,257.51,0.0,772.53
+930416,2024-07-26,South,Electronics,27in Monitor,Monica Ward,2,175.21,0.0,350.42
+930417,2024-07-10,West,Electronics,27in Monitor,Amber Dillon,3,218.27,0.0,654.81
+930418,2024-07-19,North,Electronics,27in Monitor,Joshua Molina,2,169.65,0.0,339.3
+930419,2024-07-18,South,Electronics,27in Monitor,Sarah Harris,5,171.4,0.0,857.0
+930420,2024-07-03,Central,Electronics,27in Monitor,Joshua Molina,1,160.87,0.0,160.87
+930421,2024-07-08,West,Electronics,27in Monitor,Joshua Molina,2,214.49,0.1,386.08
+930422,2024-07-27,East,Electronics,27in Monitor,Patrick Torres,2,224.85,0.05,427.22
+930423,2024-07-23,West,Electronics,27in Monitor,Steven Ramsey,1,241.61,0.0,241.61
+930424,2024-07-11,West,Electronics,27in Monitor,Steven Ramsey,1,211.76,0.0,211.76
+930425,2024-07-26,East,Electronics,27in Monitor,Isaiah Carter,3,197.96,0.0,593.88
+930426,2024-07-07,West,Electronics,27in Monitor,Jennifer Martin,5,201.16,0.0,1005.8
+930427,2024-07-02,South,Electronics,27in Monitor,Sabrina Larsen,1,150.39,0.0,150.39
+930428,2024-07-20,East,Electronics,27in Monitor,Sabrina Larsen,4,148.78,0.0,595.12
+930429,2024-07-12,East,Electronics,27in Monitor,Sabrina Larsen,4,200.93,0.0,803.72
+930430,2024-07-31,West,Electronics,27in Monitor,Angelica Castro,2,241.19,0.0,482.38
+930431,2024-07-03,South,Electronics,27in Monitor,Jennifer Martin,5,210.26,0.0,1051.3
+930432,2024-07-07,South,Electronics,27in Monitor,Steven Kramer,4,154.18,0.0,616.72
+930433,2024-07-01,East,Electronics,27in Monitor,Jennifer Martin,1,156.32,0.0,156.32
+930434,2024-07-28,East,Electronics,27in Monitor,Sarah Harris,5,205.37,0.0,1026.85
+930435,2024-07-04,South,Electronics,27in Monitor,Steven Ramsey,2,211.62,0.0,423.24
+930436,2024-07-16,West,Electronics,27in Monitor,John Herman,4,210.46,0.1,757.66
+930437,2024-07-02,West,Electronics,27in Monitor,Amber Dillon,3,246.94,0.1,666.74
+930438,2024-07-23,West,Electronics,27in Monitor,Patrick Torres,3,144.91,0.05,412.99
+930439,2024-07-13,East,Electronics,27in Monitor,Paul Clark,5,151.41,0.0,757.05
+930440,2024-07-15,West,Electronics,27in Monitor,Angelica Castro,2,146.78,0.1,264.2
+930441,2024-07-24,South,Electronics,27in Monitor,Joshua Molina,2,214.39,0.0,428.78
+930442,2024-07-26,South,Electronics,27in Monitor,Jennifer Martin,2,172.56,0.0,345.12
+930443,2024-07-31,West,Electronics,27in Monitor,Joshua Molina,4,168.1,0.15,571.54
+930444,2024-07-26,West,Electronics,27in Monitor,Amber Dillon,1,231.94,0.0,231.94
+930445,2024-07-06,South,Electronics,27in Monitor,Sarah Harris,3,150.58,0.0,451.74
+930446,2024-07-13,South,Electronics,27in Monitor,Nathan Brooks,3,226.33,0.0,678.99
+930447,2024-07-29,Central,Electronics,27in Monitor,Monica Ward,2,149.61,0.0,299.22
+930448,2024-07-17,East,Electronics,27in Monitor,Monica Ward,3,223.97,0.1,604.72
+930449,2024-07-22,West,Electronics,27in Monitor,Isaiah Carter,3,150.28,0.1,405.76
+930450,2024-07-16,Central,Electronics,27in Monitor,John Herman,1,229.79,0.0,229.79
+930451,2024-07-10,Central,Electronics,27in Monitor,Jennifer Martin,1,252.72,0.0,252.72
+930452,2024-07-29,Central,Electronics,27in Monitor,Isaiah Carter,3,248.7,0.0,746.1
+930453,2024-07-29,East,Electronics,27in Monitor,Isaiah Carter,2,194.4,0.0,388.8
+930454,2024-07-14,East,Electronics,27in Monitor,Steven Ramsey,2,199.27,0.0,398.54
+930455,2024-07-21,West,Electronics,27in Monitor,Monica Ward,3,160.78,0.0,482.34
+930456,2024-07-04,North,Electronics,27in Monitor,John Herman,2,246.24,0.05,467.86
+930457,2024-07-02,East,Electronics,27in Monitor,Monica Ward,5,142.99,0.05,679.2
+930458,2024-07-09,South,Electronics,27in Monitor,Nathan Brooks,4,229.59,0.0,918.36
+930459,2024-07-02,Central,Electronics,27in Monitor,Steven Kramer,4,214.25,0.05,814.15
+930460,2024-07-17,Central,Electronics,Bluetooth Speaker,Angelica Castro,1,65.63,0.0,65.63
+930461,2024-07-17,West,Electronics,Bluetooth Speaker,Amber Dillon,2,68.0,0.0,136.0
+930462,2024-07-28,West,Electronics,Bluetooth Speaker,Isaiah Carter,1,49.72,0.0,49.72
+930463,2024-07-22,Central,Electronics,Bluetooth Speaker,Monica Ward,5,49.31,0.1,221.9
+930464,2024-07-24,South,Electronics,Bluetooth Speaker,Paul Clark,1,66.14,0.0,66.14
+930465,2024-07-08,Central,Electronics,Bluetooth Speaker,Isaiah Carter,1,60.59,0.0,60.59
+930466,2024-07-20,West,Electronics,Bluetooth Speaker,Steven Ramsey,1,42.72,0.0,42.72
+930467,2024-07-10,South,Electronics,Bluetooth Speaker,Sarah Harris,1,36.83,0.0,36.83
+930468,2024-07-16,Central,Electronics,Bluetooth Speaker,Jennifer Martin,4,72.01,0.05,273.64
+930469,2024-07-25,South,Electronics,Bluetooth Speaker,Angelica Castro,3,54.72,0.0,164.16
+930470,2024-07-01,Central,Electronics,Bluetooth Speaker,Nathan Brooks,3,58.76,0.05,167.47
+930471,2024-07-25,North,Electronics,Bluetooth Speaker,John Herman,4,51.06,0.0,204.24
+930472,2024-07-25,North,Electronics,Bluetooth Speaker,Sarah Harris,1,41.06,0.05,39.01
+930473,2024-07-14,North,Electronics,Bluetooth Speaker,Amber Dillon,1,69.98,0.0,69.98
+930474,2024-07-21,West,Electronics,Bluetooth Speaker,Paul Clark,1,40.03,0.05,38.03
+930475,2024-07-08,Central,Electronics,Bluetooth Speaker,Angelica Castro,4,57.12,0.1,205.63
+930476,2024-07-17,South,Electronics,Bluetooth Speaker,Angelica Castro,2,70.19,0.0,140.38
+930477,2024-07-12,West,Electronics,Bluetooth Speaker,Amber Dillon,4,61.77,0.15,210.02
+930478,2024-07-28,Central,Electronics,Bluetooth Speaker,Jennifer Martin,2,64.71,0.0,129.42
+930479,2024-07-22,East,Electronics,Bluetooth Speaker,Jennifer Martin,4,44.85,0.0,179.4
+930480,2024-07-16,North,Electronics,Bluetooth Speaker,Amber Dillon,1,48.48,0.0,48.48
+930481,2024-07-22,Central,Electronics,Bluetooth Speaker,Sabrina Larsen,2,67.31,0.0,134.62
+930482,2024-07-27,South,Electronics,Bluetooth Speaker,Joshua Molina,5,72.3,0.0,361.5
+930483,2024-07-13,West,Electronics,Bluetooth Speaker,Steven Ramsey,1,54.82,0.0,54.82
+930484,2024-07-12,Central,Electronics,Bluetooth Speaker,Sarah Harris,1,34.98,0.0,34.98
+930485,2024-07-30,West,Electronics,Bluetooth Speaker,Sabrina Larsen,1,67.59,0.0,67.59
+930486,2024-07-06,North,Electronics,Bluetooth Speaker,Patrick Torres,1,72.36,0.0,72.36
+930487,2024-07-01,South,Electronics,Bluetooth Speaker,John Herman,3,40.65,0.0,121.95
+930488,2024-07-11,South,Electronics,Bluetooth Speaker,Jennifer Martin,5,59.25,0.0,296.25
+930489,2024-07-30,West,Electronics,Bluetooth Speaker,Sarah Harris,1,74.83,0.0,74.83
+930490,2024-07-13,West,Electronics,Bluetooth Speaker,John Herman,1,46.35,0.0,46.35
+930491,2024-07-17,South,Electronics,Bluetooth Speaker,Monica Ward,1,58.46,0.0,58.46
+930492,2024-07-02,North,Electronics,Bluetooth Speaker,Paul Clark,2,42.21,0.0,84.42
+930493,2024-07-27,Central,Electronics,Bluetooth Speaker,Steven Kramer,1,58.07,0.0,58.07
+930494,2024-07-12,East,Electronics,Bluetooth Speaker,Angelica Castro,2,64.47,0.05,122.49
+930495,2024-07-13,East,Electronics,Bluetooth Speaker,Angelica Castro,4,51.23,0.0,204.92
+930496,2024-07-13,East,Electronics,Bluetooth Speaker,Angelica Castro,3,69.34,0.0,208.02
+930497,2024-07-21,West,Electronics,Bluetooth Speaker,Steven Kramer,4,51.75,0.0,207.0
+930498,2024-07-30,East,Electronics,Bluetooth Speaker,Steven Ramsey,1,50.43,0.0,50.43
+930499,2024-07-17,North,Furniture,Office Chair,Steven Ramsey,3,106.56,0.0,319.68
+930500,2024-07-30,West,Furniture,Office Chair,Paul Clark,1,180.33,0.0,180.33
+930501,2024-07-20,North,Furniture,Office Chair,Jennifer Martin,4,214.74,0.0,858.96
+930502,2024-07-12,West,Furniture,Office Chair,Steven Ramsey,4,138.74,0.0,554.96
+930503,2024-07-02,North,Furniture,Office Chair,Sabrina Larsen,1,111.86,0.0,111.86
+930504,2024-07-14,North,Furniture,Office Chair,Isaiah Carter,4,167.76,0.0,671.04
+930505,2024-07-16,North,Furniture,Office Chair,Jennifer Martin,1,194.61,0.05,184.88
+930506,2024-07-13,West,Furniture,Office Chair,Jennifer Martin,3,105.87,0.0,317.61
+930507,2024-07-26,West,Furniture,Office Chair,Sarah Harris,3,118.2,0.15,301.41
+930508,2024-07-15,East,Furniture,Office Chair,Sabrina Larsen,4,113.1,0.0,452.4
+930509,2024-07-06,South,Furniture,Office Chair,Angelica Castro,2,158.91,0.0,317.82
+930510,2024-07-21,North,Furniture,Office Chair,Steven Ramsey,1,140.1,0.0,140.1
+930511,2024-07-13,North,Furniture,Office Chair,John Herman,2,131.59,0.1,236.86
+930512,2024-07-03,East,Furniture,Office Chair,Isaiah Carter,2,111.29,0.0,222.58
+930513,2024-07-01,West,Furniture,Office Chair,Isaiah Carter,2,183.49,0.0,366.98
+930514,2024-07-16,North,Furniture,Office Chair,Steven Kramer,2,200.52,0.0,401.04
+930515,2024-07-08,Central,Furniture,Office Chair,Joshua Molina,1,159.83,0.0,159.83
+930516,2024-07-04,North,Furniture,Office Chair,Sarah Harris,1,203.2,0.05,193.04
+930517,2024-07-31,South,Furniture,Office Chair,Steven Ramsey,5,186.29,0.1,838.3
+930518,2024-07-13,North,Furniture,Standing Desk,Steven Kramer,4,273.37,0.0,1093.48
+930519,2024-07-19,East,Furniture,Standing Desk,Paul Clark,1,293.13,0.1,263.82
+930520,2024-07-28,East,Furniture,Standing Desk,Steven Kramer,2,319.01,0.05,606.12
+930521,2024-07-23,East,Furniture,Standing Desk,Monica Ward,3,295.03,0.05,840.84
+930522,2024-07-01,North,Furniture,Standing Desk,Sarah Harris,3,152.45,0.0,457.35
+930523,2024-07-22,East,Furniture,Standing Desk,Amber Dillon,1,188.47,0.05,179.05
+930524,2024-07-29,East,Furniture,Standing Desk,Jennifer Martin,1,264.42,0.0,264.42
+930525,2024-07-18,West,Furniture,Standing Desk,Patrick Torres,2,154.11,0.0,308.22
+930526,2024-07-24,West,Furniture,Standing Desk,Angelica Castro,4,292.31,0.0,1169.24
+930527,2024-07-26,South,Furniture,Standing Desk,Isaiah Carter,2,233.84,0.1,420.91
+930528,2024-07-14,West,Furniture,Standing Desk,Joshua Molina,2,336.0,0.05,638.4
+930529,2024-07-21,Central,Furniture,Standing Desk,Joshua Molina,3,303.54,0.0,910.62
+930530,2024-07-25,East,Furniture,Standing Desk,Sabrina Larsen,2,363.83,0.0,727.66
+930531,2024-07-15,East,Furniture,Standing Desk,Angelica Castro,1,285.43,0.0,285.43
+930532,2024-07-12,South,Furniture,Standing Desk,Amber Dillon,1,282.49,0.0,282.49
+930533,2024-07-23,Central,Furniture,Standing Desk,Monica Ward,2,250.77,0.05,476.46
+930534,2024-07-30,West,Furniture,Standing Desk,Patrick Torres,5,239.67,0.0,1198.35
+930535,2024-07-03,South,Furniture,Standing Desk,Jennifer Martin,2,318.8,0.0,637.6
+930536,2024-07-21,West,Furniture,Standing Desk,Jennifer Martin,1,255.41,0.0,255.41
+930537,2024-07-04,North,Furniture,Standing Desk,Steven Kramer,3,206.95,0.0,620.85
+930538,2024-07-25,South,Furniture,Standing Desk,John Herman,2,253.88,0.0,507.76
+930539,2024-07-30,Central,Furniture,Standing Desk,Angelica Castro,1,213.99,0.0,213.99
+930540,2024-07-30,North,Furniture,Standing Desk,Jennifer Martin,5,259.91,0.1,1169.6
+930541,2024-07-04,South,Furniture,Standing Desk,John Herman,2,271.46,0.0,542.92
+930542,2024-07-31,Central,Furniture,Standing Desk,Isaiah Carter,2,190.65,0.0,381.3
+930543,2024-07-04,Central,Furniture,Standing Desk,Paul Clark,2,303.06,0.0,606.12
+930544,2024-07-28,West,Furniture,Standing Desk,Jennifer Martin,3,366.01,0.0,1098.03
+930545,2024-07-27,West,Furniture,Standing Desk,Steven Kramer,2,281.8,0.0,563.6
+930546,2024-07-17,South,Furniture,Standing Desk,Steven Ramsey,2,358.06,0.0,716.12
+930547,2024-07-03,South,Furniture,Standing Desk,Paul Clark,1,334.49,0.05,317.77
+930548,2024-07-18,West,Furniture,Standing Desk,Sarah Harris,3,195.81,0.0,587.43
+930549,2024-07-21,West,Furniture,Standing Desk,Nathan Brooks,1,360.5,0.0,360.5
+930550,2024-07-27,Central,Furniture,Standing Desk,Patrick Torres,1,158.08,0.0,158.08
+930551,2024-07-04,West,Furniture,Standing Desk,Jennifer Martin,1,210.31,0.0,210.31
+930552,2024-07-02,Central,Furniture,Standing Desk,Steven Ramsey,3,365.03,0.1,985.58
+930553,2024-07-11,East,Furniture,Standing Desk,Jennifer Martin,5,362.95,0.0,1814.75
+930554,2024-07-31,West,Furniture,Standing Desk,Angelica Castro,2,332.39,0.0,664.78
+930555,2024-07-25,East,Furniture,Standing Desk,Amber Dillon,2,324.71,0.0,649.42
+930556,2024-07-11,Central,Furniture,Standing Desk,Steven Ramsey,1,297.13,0.0,297.13
+930557,2024-07-06,Central,Furniture,Standing Desk,Steven Kramer,4,284.69,0.0,1138.76
+930558,2024-07-04,Central,Furniture,Standing Desk,Steven Ramsey,3,263.94,0.1,712.64
+930559,2024-07-21,North,Furniture,Standing Desk,Sabrina Larsen,1,197.44,0.0,197.44
+930560,2024-07-13,South,Furniture,Standing Desk,Sarah Harris,3,291.89,0.0,875.67
+930561,2024-07-20,Central,Furniture,Standing Desk,Isaiah Carter,4,274.37,0.0,1097.48
+930562,2024-07-22,West,Furniture,Standing Desk,Steven Kramer,1,345.75,0.1,311.18
+930563,2024-07-28,North,Furniture,Standing Desk,Patrick Torres,1,313.16,0.0,313.16
+930564,2024-07-07,North,Furniture,Standing Desk,Nathan Brooks,5,280.05,0.05,1330.24
+930565,2024-07-25,West,Furniture,Standing Desk,Nathan Brooks,1,334.42,0.0,334.42
+930566,2024-07-25,West,Furniture,Standing Desk,Sarah Harris,1,178.9,0.0,178.9
+930567,2024-07-29,North,Furniture,Standing Desk,Steven Kramer,1,200.6,0.0,200.6
+930568,2024-07-01,Central,Furniture,Standing Desk,Joshua Molina,1,185.1,0.0,185.1
+930569,2024-07-29,East,Furniture,Standing Desk,Steven Ramsey,4,264.16,0.0,1056.64
+930570,2024-07-08,West,Furniture,Standing Desk,John Herman,2,273.66,0.1,492.59
+930571,2024-07-16,South,Furniture,Standing Desk,Sarah Harris,4,339.14,0.15,1153.08
+930572,2024-07-02,East,Furniture,Desk Lamp,Paul Clark,2,38.58,0.0,77.16
+930573,2024-07-17,South,Furniture,Desk Lamp,Jennifer Martin,2,43.74,0.0,87.48
+930574,2024-07-12,South,Furniture,Desk Lamp,Amber Dillon,1,32.33,0.0,32.33
+930575,2024-07-07,South,Furniture,Desk Lamp,Monica Ward,2,36.15,0.15,61.46
+930576,2024-07-23,North,Furniture,Desk Lamp,Amber Dillon,2,26.04,0.0,52.08
+930577,2024-07-26,West,Furniture,Desk Lamp,Amber Dillon,1,44.6,0.0,44.6
+930578,2024-07-20,Central,Furniture,Desk Lamp,Steven Ramsey,2,25.8,0.15,43.86
+930579,2024-07-23,West,Furniture,Desk Lamp,Nathan Brooks,3,31.71,0.0,95.13
+930580,2024-07-03,West,Furniture,Desk Lamp,John Herman,5,19.28,0.0,96.4
+930581,2024-07-31,Central,Furniture,Desk Lamp,Angelica Castro,1,16.36,0.0,16.36
+930582,2024-07-29,West,Furniture,Desk Lamp,Isaiah Carter,1,20.67,0.0,20.67
+930583,2024-07-07,Central,Furniture,Desk Lamp,Sarah Harris,3,27.24,0.0,81.72
+930584,2024-07-15,Central,Furniture,Desk Lamp,Sabrina Larsen,1,38.81,0.0,38.81
+930585,2024-07-27,Central,Furniture,Desk Lamp,Nathan Brooks,2,26.72,0.0,53.44
+930586,2024-07-25,South,Furniture,Desk Lamp,Isaiah Carter,4,21.38,0.0,85.52
+930587,2024-07-19,Central,Furniture,Desk Lamp,John Herman,2,36.07,0.05,68.53
+930588,2024-07-01,North,Furniture,Desk Lamp,Amber Dillon,1,42.12,0.0,42.12
+930589,2024-07-09,South,Furniture,Desk Lamp,Paul Clark,1,23.93,0.0,23.93
+930590,2024-07-05,Central,Furniture,Desk Lamp,Sabrina Larsen,1,43.99,0.05,41.79
+930591,2024-07-22,East,Furniture,Desk Lamp,Paul Clark,1,20.12,0.05,19.11
+930592,2024-07-16,West,Furniture,Desk Lamp,Isaiah Carter,4,30.53,0.05,116.01
+930593,2024-07-05,North,Furniture,Desk Lamp,Sabrina Larsen,1,38.9,0.1,35.01
+930594,2024-07-02,South,Furniture,Desk Lamp,Nathan Brooks,2,15.15,0.0,30.3
+930595,2024-07-19,South,Furniture,Desk Lamp,Angelica Castro,1,44.24,0.0,44.24
+930596,2024-07-29,South,Furniture,Desk Lamp,Monica Ward,1,30.11,0.0,30.11
+930597,2024-07-18,West,Furniture,Desk Lamp,Steven Ramsey,5,19.53,0.0,97.65
+930598,2024-07-20,East,Furniture,Desk Lamp,Steven Ramsey,4,33.53,0.1,120.71
+930599,2024-07-17,South,Furniture,Desk Lamp,Steven Ramsey,3,29.6,0.15,75.48
+930600,2024-07-13,Central,Furniture,Desk Lamp,Sabrina Larsen,1,26.96,0.1,24.26
+930601,2024-07-07,South,Furniture,Desk Lamp,Angelica Castro,1,25.28,0.1,22.75
+930602,2024-07-23,South,Furniture,Desk Lamp,Sabrina Larsen,2,27.14,0.0,54.28
+930603,2024-07-07,South,Furniture,Desk Lamp,Nathan Brooks,1,17.78,0.0,17.78
+930604,2024-07-15,North,Furniture,Desk Lamp,Sarah Harris,2,30.42,0.0,60.84
+930605,2024-07-17,North,Furniture,Desk Lamp,Monica Ward,2,17.52,0.15,29.78
+930606,2024-07-27,South,Furniture,Desk Lamp,Nathan Brooks,2,44.14,0.0,88.28
+930607,2024-07-21,South,Furniture,Desk Lamp,Jennifer Martin,1,34.37,0.15,29.21
+930608,2024-07-23,South,Furniture,Desk Lamp,Patrick Torres,3,42.42,0.1,114.53
+930609,2024-07-12,North,Furniture,Desk Lamp,Steven Ramsey,1,32.03,0.05,30.43
+930610,2024-07-12,North,Furniture,Desk Lamp,Paul Clark,1,25.8,0.0,25.8
+930611,2024-07-30,East,Furniture,Desk Lamp,Nathan Brooks,5,35.13,0.0,175.65
+930612,2024-07-08,South,Furniture,Desk Lamp,Monica Ward,4,36.04,0.0,144.16
+930613,2024-07-31,East,Furniture,Desk Lamp,Joshua Molina,1,21.65,0.1,19.48
+930614,2024-07-24,North,Furniture,Desk Lamp,Steven Kramer,1,38.68,0.0,38.68
+930615,2024-07-30,Central,Furniture,Desk Lamp,Joshua Molina,3,23.73,0.0,71.19
+930616,2024-07-03,North,Furniture,Desk Lamp,Joshua Molina,4,19.8,0.0,79.2
+930617,2024-07-25,West,Furniture,Desk Lamp,Nathan Brooks,1,42.79,0.05,40.65
+930618,2024-07-30,West,Furniture,Desk Lamp,Amber Dillon,2,39.53,0.0,79.06
+930619,2024-07-06,East,Furniture,Desk Lamp,Patrick Torres,3,44.33,0.0,132.99
+930620,2024-07-26,Central,Furniture,Desk Lamp,Joshua Molina,1,43.12,0.0,43.12
+930621,2024-07-11,South,Furniture,Desk Lamp,Monica Ward,2,32.15,0.0,64.3
+930622,2024-07-23,East,Furniture,Desk Lamp,Patrick Torres,1,44.1,0.0,44.1
+930623,2024-07-27,North,Furniture,Desk Lamp,Jennifer Martin,1,22.98,0.05,21.83
+930624,2024-07-17,Central,Furniture,Desk Lamp,Isaiah Carter,3,23.52,0.0,70.56
+930625,2024-07-05,South,Furniture,Desk Lamp,Jennifer Martin,1,33.3,0.1,29.97
+930626,2024-07-01,East,Furniture,Desk Lamp,John Herman,1,16.36,0.1,14.72
+930627,2024-07-01,North,Furniture,Desk Lamp,Jennifer Martin,2,25.73,0.0,51.46
+930628,2024-07-28,North,Furniture,Desk Lamp,Jennifer Martin,2,38.69,0.0,77.38
+930629,2024-07-22,West,Furniture,Desk Lamp,Steven Kramer,3,22.05,0.15,56.23
+930630,2024-07-03,East,Furniture,Desk Lamp,Nathan Brooks,2,24.07,0.0,48.14
+930631,2024-07-08,North,Furniture,Desk Lamp,Paul Clark,1,30.6,0.0,30.6
+930632,2024-07-01,South,Furniture,Desk Lamp,Patrick Torres,2,30.82,0.0,61.64
+930633,2024-07-18,North,Furniture,Desk Lamp,Sabrina Larsen,1,26.54,0.05,25.21
+930634,2024-07-30,Central,Furniture,Desk Lamp,Joshua Molina,1,34.27,0.05,32.56
+930635,2024-07-16,South,Furniture,Desk Lamp,Patrick Torres,4,16.0,0.1,57.6
+930636,2024-07-02,Central,Furniture,Desk Lamp,Joshua Molina,2,35.15,0.0,70.3
+930637,2024-07-06,East,Furniture,Desk Lamp,Joshua Molina,3,43.85,0.0,131.55
+930638,2024-07-23,South,Furniture,Desk Lamp,Sarah Harris,1,18.21,0.0,18.21
+930639,2024-07-17,North,Furniture,Desk Lamp,Steven Ramsey,1,17.18,0.0,17.18
+930640,2024-07-10,South,Furniture,Desk Lamp,Patrick Torres,4,24.92,0.0,99.68
+930641,2024-07-24,South,Furniture,Desk Lamp,Monica Ward,3,27.87,0.05,79.43
+930642,2024-07-03,Central,Furniture,Desk Lamp,Joshua Molina,1,19.24,0.15,16.35
+930643,2024-07-16,North,Furniture,Desk Lamp,Joshua Molina,3,34.32,0.15,87.52
+930644,2024-07-22,Central,Office Supplies,Printer Paper (Ream),Steven Ramsey,3,6.73,0.0,20.19
+930645,2024-07-22,Central,Office Supplies,Printer Paper (Ream),Angelica Castro,4,5.31,0.0,21.24
+930646,2024-07-31,North,Office Supplies,Printer Paper (Ream),Patrick Torres,1,4.34,0.0,4.34
+930647,2024-07-28,North,Office Supplies,Printer Paper (Ream),Isaiah Carter,1,5.47,0.0,5.47
+930648,2024-07-31,North,Office Supplies,Printer Paper (Ream),Steven Ramsey,3,5.7,0.0,17.1
+930649,2024-07-05,East,Office Supplies,Printer Paper (Ream),Angelica Castro,3,4.53,0.0,13.59
+930650,2024-07-20,Central,Office Supplies,Printer Paper (Ream),Isaiah Carter,5,4.87,0.0,24.35
+930651,2024-07-12,West,Office Supplies,Printer Paper (Ream),Nathan Brooks,2,3.0,0.0,6.0
+930652,2024-07-22,North,Office Supplies,Printer Paper (Ream),Isaiah Carter,1,5.72,0.0,5.72
+930653,2024-07-17,South,Office Supplies,Printer Paper (Ream),Steven Kramer,2,3.68,0.0,7.36
+930654,2024-07-25,South,Office Supplies,Printer Paper (Ream),Steven Ramsey,2,6.36,0.0,12.72
+930655,2024-07-08,East,Office Supplies,Printer Paper (Ream),John Herman,3,4.06,0.0,12.18
+930656,2024-07-30,North,Office Supplies,Printer Paper (Ream),Angelica Castro,3,3.22,0.0,9.66
+930657,2024-07-08,East,Office Supplies,Printer Paper (Ream),Sabrina Larsen,1,6.39,0.0,6.39
+930658,2024-07-05,West,Office Supplies,Printer Paper (Ream),Joshua Molina,2,7.14,0.0,14.28
+930659,2024-07-24,West,Office Supplies,Printer Paper (Ream),Nathan Brooks,1,5.12,0.0,5.12
+930660,2024-07-10,North,Office Supplies,Printer Paper (Ream),Paul Clark,5,3.67,0.0,18.35
+930661,2024-07-16,South,Office Supplies,Printer Paper (Ream),Paul Clark,1,5.7,0.0,5.7
+930662,2024-07-12,North,Office Supplies,Printer Paper (Ream),Nathan Brooks,1,6.56,0.0,6.56
+930663,2024-07-07,South,Office Supplies,Printer Paper (Ream),Sarah Harris,4,3.6,0.15,12.24
+930664,2024-07-11,North,Office Supplies,Printer Paper (Ream),Paul Clark,1,3.07,0.0,3.07
+930665,2024-07-08,Central,Office Supplies,Printer Paper (Ream),Steven Kramer,1,6.24,0.0,6.24
+930666,2024-07-20,South,Office Supplies,Printer Paper (Ream),Angelica Castro,1,4.46,0.0,4.46
+930667,2024-07-28,Central,Office Supplies,Printer Paper (Ream),Monica Ward,1,7.94,0.1,7.15
+930668,2024-07-04,North,Office Supplies,Printer Paper (Ream),Monica Ward,1,6.27,0.0,6.27
+930669,2024-07-25,North,Office Supplies,Printer Paper (Ream),Jennifer Martin,1,5.65,0.0,5.65
+930670,2024-07-20,Central,Office Supplies,Printer Paper (Ream),Sabrina Larsen,1,3.6,0.0,3.6
+930671,2024-07-06,South,Office Supplies,Printer Paper (Ream),Angelica Castro,1,3.87,0.05,3.68
+930672,2024-07-30,South,Office Supplies,Printer Paper (Ream),Steven Ramsey,3,3.85,0.0,11.55
+930673,2024-07-02,South,Office Supplies,Printer Paper (Ream),Angelica Castro,2,7.35,0.0,14.7
+930674,2024-07-22,Central,Office Supplies,Printer Paper (Ream),Angelica Castro,1,6.37,0.0,6.37
+930675,2024-07-31,South,Office Supplies,Printer Paper (Ream),Isaiah Carter,1,7.98,0.0,7.98
+930676,2024-07-13,East,Office Supplies,Printer Paper (Ream),John Herman,5,3.93,0.05,18.67
+930677,2024-07-06,Central,Office Supplies,Printer Paper (Ream),Steven Kramer,2,6.61,0.0,13.22
+930678,2024-07-14,South,Office Supplies,Printer Paper (Ream),Nathan Brooks,3,7.4,0.1,19.98
+930679,2024-07-02,Central,Office Supplies,Stapler,Sabrina Larsen,4,5.75,0.0,23.0
+930680,2024-07-08,Central,Office Supplies,Stapler,Steven Kramer,1,8.99,0.1,8.09
+930681,2024-07-11,South,Office Supplies,Stapler,Patrick Torres,4,11.95,0.0,47.8
+930682,2024-07-08,East,Office Supplies,Stapler,Angelica Castro,1,9.89,0.15,8.41
+930683,2024-07-08,South,Office Supplies,Stapler,Steven Kramer,4,10.34,0.0,41.36
+930684,2024-07-24,East,Office Supplies,Stapler,John Herman,1,6.35,0.05,6.03
+930685,2024-07-04,West,Office Supplies,Stapler,Steven Ramsey,1,9.96,0.0,9.96
+930686,2024-07-11,West,Office Supplies,Stapler,Joshua Molina,2,4.33,0.0,8.66
+930687,2024-07-21,West,Office Supplies,Stapler,Monica Ward,1,11.55,0.05,10.97
+930688,2024-07-29,North,Office Supplies,Stapler,Sabrina Larsen,1,10.98,0.0,10.98
+930689,2024-07-07,West,Office Supplies,Stapler,John Herman,1,7.01,0.0,7.01
+930690,2024-07-14,North,Office Supplies,Stapler,Amber Dillon,1,8.74,0.05,8.3
+930691,2024-07-29,West,Office Supplies,Stapler,Angelica Castro,1,11.88,0.0,11.88
+930692,2024-07-09,Central,Office Supplies,Stapler,Jennifer Martin,5,7.54,0.0,37.7
+930693,2024-07-23,South,Office Supplies,Stapler,Patrick Torres,4,8.06,0.0,32.24
+930694,2024-07-26,East,Office Supplies,Stapler,Isaiah Carter,5,10.93,0.0,54.65
+930695,2024-07-26,Central,Office Supplies,Stapler,Joshua Molina,1,7.52,0.1,6.77
+930696,2024-07-02,North,Office Supplies,Stapler,John Herman,4,6.55,0.0,26.2
+930697,2024-07-31,West,Office Supplies,Stapler,Sabrina Larsen,3,7.68,0.0,23.04
+930698,2024-07-02,North,Office Supplies,Stapler,Jennifer Martin,1,5.13,0.0,5.13
+930699,2024-07-03,North,Office Supplies,Stapler,Patrick Torres,5,11.77,0.15,50.02
+930700,2024-07-29,North,Office Supplies,Stapler,Joshua Molina,1,10.93,0.0,10.93
+930701,2024-07-25,Central,Office Supplies,Stapler,Steven Kramer,1,9.29,0.0,9.29
+930702,2024-07-20,South,Office Supplies,Stapler,Monica Ward,1,10.48,0.15,8.91
+930703,2024-07-29,East,Office Supplies,Stapler,Steven Kramer,1,4.25,0.15,3.61
+930704,2024-07-15,South,Office Supplies,Stapler,Steven Kramer,1,11.64,0.05,11.06
+930705,2024-07-10,South,Office Supplies,Stapler,Patrick Torres,1,8.3,0.05,7.89
+930706,2024-07-04,Central,Office Supplies,Stapler,Sabrina Larsen,5,6.17,0.05,29.31
+930707,2024-07-22,South,Office Supplies,Stapler,Patrick Torres,1,6.86,0.0,6.86
+930708,2024-07-20,South,Office Supplies,Stapler,Isaiah Carter,1,10.06,0.0,10.06
+930709,2024-07-28,West,Office Supplies,Stapler,Steven Kramer,5,5.63,0.0,28.15
+930710,2024-07-13,Central,Office Supplies,Stapler,Patrick Torres,4,4.1,0.0,16.4
+930711,2024-07-29,Central,Office Supplies,Stapler,Patrick Torres,2,8.76,0.0,17.52
+930712,2024-07-13,West,Office Supplies,Stapler,Jennifer Martin,4,9.74,0.0,38.96
+930713,2024-07-27,South,Office Supplies,Stapler,Jennifer Martin,4,6.47,0.0,25.88
+930714,2024-07-16,South,Office Supplies,Stapler,Steven Kramer,3,8.54,0.0,25.62
+930715,2024-07-08,Central,Office Supplies,Stapler,Nathan Brooks,2,6.32,0.0,12.64
+930716,2024-07-27,East,Office Supplies,Stapler,Steven Kramer,2,9.9,0.05,18.81
+930717,2024-07-02,West,Office Supplies,Stapler,Joshua Molina,1,11.99,0.0,11.99
+930718,2024-07-17,East,Office Supplies,Stapler,Sabrina Larsen,5,10.0,0.0,50.0
+930719,2024-07-04,North,Office Supplies,Stapler,Amber Dillon,4,11.63,0.1,41.87
+930720,2024-07-25,West,Office Supplies,Stapler,Sarah Harris,3,6.18,0.0,18.54
+930721,2024-07-31,East,Office Supplies,Stapler,Amber Dillon,1,11.12,0.05,10.56
+930722,2024-07-06,West,Office Supplies,Stapler,Sabrina Larsen,3,4.72,0.0,14.16
+930723,2024-07-29,South,Office Supplies,Stapler,Angelica Castro,2,4.77,0.1,8.59
+930724,2024-07-29,East,Office Supplies,Stapler,Patrick Torres,2,5.75,0.1,10.35
+930725,2024-07-07,South,Office Supplies,Stapler,Isaiah Carter,3,10.42,0.0,31.26
+930726,2024-07-06,West,Office Supplies,Stapler,Steven Kramer,2,9.92,0.0,19.84
+930727,2024-07-27,North,Office Supplies,Stapler,Isaiah Carter,1,6.12,0.0,6.12
+930728,2024-07-09,North,Office Supplies,Stapler,Jennifer Martin,2,7.99,0.0,15.98
+930729,2024-07-05,South,Office Supplies,Stapler,Nathan Brooks,1,5.76,0.0,5.76
+930730,2024-07-09,West,Office Supplies,Notebook Pack,Nathan Brooks,2,14.9,0.1,26.82
+930731,2024-07-09,South,Office Supplies,Notebook Pack,Steven Kramer,1,5.91,0.0,5.91
+930732,2024-07-03,West,Office Supplies,Notebook Pack,Paul Clark,3,8.29,0.0,24.87
+930733,2024-07-18,North,Office Supplies,Notebook Pack,Jennifer Martin,1,8.8,0.1,7.92
+930734,2024-07-20,South,Office Supplies,Notebook Pack,Jennifer Martin,4,14.58,0.05,55.4
+930735,2024-07-26,North,Office Supplies,Notebook Pack,Amber Dillon,4,9.97,0.05,37.89
+930736,2024-07-05,Central,Office Supplies,Notebook Pack,Amber Dillon,2,7.95,0.05,15.1
+930737,2024-07-24,North,Office Supplies,Notebook Pack,Amber Dillon,1,5.75,0.05,5.46
+930738,2024-07-20,Central,Office Supplies,Notebook Pack,Jennifer Martin,3,12.22,0.0,36.66
+930739,2024-07-02,East,Office Supplies,Notebook Pack,Isaiah Carter,4,8.32,0.05,31.62
+930740,2024-07-12,North,Office Supplies,Notebook Pack,Steven Kramer,1,12.65,0.1,11.38
+930741,2024-07-03,West,Office Supplies,Notebook Pack,Joshua Molina,3,7.03,0.0,21.09
+930742,2024-07-26,Central,Office Supplies,Notebook Pack,Amber Dillon,1,9.94,0.0,9.94
+930743,2024-07-20,North,Office Supplies,Notebook Pack,Sabrina Larsen,5,10.08,0.15,42.84
+930744,2024-07-22,South,Office Supplies,Notebook Pack,John Herman,2,9.74,0.1,17.53
+930745,2024-07-01,South,Office Supplies,Notebook Pack,Sarah Harris,3,12.63,0.05,36.0
+930746,2024-07-19,Central,Office Supplies,Notebook Pack,Angelica Castro,4,10.67,0.1,38.41
+930747,2024-07-28,East,Office Supplies,Notebook Pack,Paul Clark,1,9.25,0.15,7.86
+930748,2024-07-14,Central,Office Supplies,Notebook Pack,John Herman,1,11.92,0.15,10.13
+930749,2024-07-21,East,Office Supplies,Notebook Pack,Joshua Molina,1,14.56,0.0,14.56
+930750,2024-07-04,South,Office Supplies,Notebook Pack,Steven Kramer,1,9.46,0.0,9.46
+930751,2024-07-20,Central,Office Supplies,Notebook Pack,Paul Clark,3,8.65,0.0,25.95
+930752,2024-07-08,North,Office Supplies,Notebook Pack,Joshua Molina,2,11.29,0.05,21.45
+930753,2024-07-13,Central,Office Supplies,Notebook Pack,Nathan Brooks,2,14.67,0.1,26.41
+930754,2024-07-08,West,Office Supplies,Notebook Pack,Isaiah Carter,3,6.99,0.0,20.97
+930755,2024-07-21,North,Office Supplies,Notebook Pack,Patrick Torres,1,12.85,0.1,11.56
+930756,2024-07-28,South,Office Supplies,Notebook Pack,Sabrina Larsen,2,8.57,0.0,17.14
+930757,2024-07-28,North,Office Supplies,Notebook Pack,Angelica Castro,5,5.78,0.0,28.9
+930758,2024-07-09,West,Office Supplies,Notebook Pack,Steven Kramer,5,8.5,0.1,38.25
+930759,2024-07-24,West,Office Supplies,Notebook Pack,Joshua Molina,1,12.86,0.0,12.86
+930760,2024-07-28,South,Office Supplies,Notebook Pack,Angelica Castro,2,9.98,0.05,18.96
+930761,2024-07-24,East,Office Supplies,Notebook Pack,Nathan Brooks,4,5.26,0.0,21.04
+930762,2024-07-03,Central,Office Supplies,Notebook Pack,Patrick Torres,1,14.38,0.0,14.38
+930763,2024-07-20,South,Office Supplies,Notebook Pack,Sarah Harris,5,8.54,0.15,36.29
+930764,2024-07-16,North,Office Supplies,Notebook Pack,Monica Ward,2,5.46,0.0,10.92
+930765,2024-07-13,Central,Office Supplies,Notebook Pack,Patrick Torres,4,7.71,0.0,30.84
+930766,2024-07-29,West,Office Supplies,Notebook Pack,Amber Dillon,1,5.41,0.0,5.41
+930767,2024-07-23,Central,Office Supplies,Notebook Pack,Jennifer Martin,1,12.48,0.0,12.48
+930768,2024-07-05,South,Office Supplies,Notebook Pack,Jennifer Martin,2,6.96,0.15,11.83
+930769,2024-07-03,Central,Office Supplies,Notebook Pack,Patrick Torres,4,10.88,0.0,43.52
+930770,2024-07-30,North,Office Supplies,Notebook Pack,Sabrina Larsen,2,10.06,0.05,19.11
+930771,2024-07-26,Central,Office Supplies,Notebook Pack,Isaiah Carter,1,7.71,0.0,7.71
+930772,2024-07-29,South,Office Supplies,Notebook Pack,Paul Clark,2,13.52,0.15,22.98
+930773,2024-07-09,West,Office Supplies,Notebook Pack,Nathan Brooks,3,6.31,0.0,18.93
+930774,2024-07-04,West,Office Supplies,Notebook Pack,Sarah Harris,5,7.86,0.0,39.3
+930775,2024-07-01,North,Home & Kitchen,Coffee Maker,John Herman,2,47.76,0.0,95.52
+930776,2024-07-04,Central,Home & Kitchen,Coffee Maker,Sabrina Larsen,3,51.99,0.05,148.17
+930777,2024-07-03,North,Home & Kitchen,Coffee Maker,Jennifer Martin,1,47.84,0.0,47.84
+930778,2024-07-08,East,Home & Kitchen,Coffee Maker,Angelica Castro,4,47.07,0.15,160.04
+930779,2024-07-18,West,Home & Kitchen,Coffee Maker,John Herman,3,49.99,0.1,134.97
+930780,2024-07-27,West,Home & Kitchen,Coffee Maker,Amber Dillon,3,45.05,0.0,135.15
+930781,2024-07-21,West,Home & Kitchen,Coffee Maker,John Herman,1,32.18,0.15,27.35
+930782,2024-07-20,North,Home & Kitchen,Coffee Maker,Isaiah Carter,1,63.49,0.05,60.32
+930783,2024-07-27,Central,Home & Kitchen,Coffee Maker,Nathan Brooks,1,55.08,0.0,55.08
+930784,2024-07-11,West,Home & Kitchen,Coffee Maker,Nathan Brooks,1,40.12,0.0,40.12
+930785,2024-07-25,South,Home & Kitchen,Coffee Maker,Angelica Castro,2,50.35,0.1,90.63
+930786,2024-07-03,Central,Home & Kitchen,Coffee Maker,Joshua Molina,4,32.46,0.0,129.84
+930787,2024-07-14,East,Home & Kitchen,Coffee Maker,Patrick Torres,1,35.77,0.05,33.98
+930788,2024-07-19,South,Home & Kitchen,Coffee Maker,John Herman,4,79.82,0.1,287.35
+930789,2024-07-07,South,Home & Kitchen,Coffee Maker,Angelica Castro,1,66.45,0.0,66.45
+930790,2024-07-23,South,Home & Kitchen,Coffee Maker,Jennifer Martin,2,63.59,0.0,127.18
+930791,2024-07-13,South,Home & Kitchen,Coffee Maker,John Herman,3,57.04,0.0,171.12
+930792,2024-07-29,East,Home & Kitchen,Coffee Maker,Jennifer Martin,1,60.79,0.15,51.67
+930793,2024-07-13,East,Home & Kitchen,Coffee Maker,Jennifer Martin,5,53.43,0.0,267.15
+930794,2024-07-06,East,Home & Kitchen,Coffee Maker,Joshua Molina,1,52.81,0.05,50.17
+930795,2024-07-23,West,Home & Kitchen,Coffee Maker,Sabrina Larsen,4,57.03,0.0,228.12
+930796,2024-07-12,West,Home & Kitchen,Coffee Maker,Patrick Torres,4,44.38,0.0,177.52
+930797,2024-07-19,North,Home & Kitchen,Coffee Maker,Paul Clark,1,77.23,0.0,77.23
+930798,2024-07-10,Central,Home & Kitchen,Coffee Maker,John Herman,2,71.6,0.1,128.88
+930799,2024-07-29,North,Home & Kitchen,Air Fryer,John Herman,2,117.67,0.0,235.34
+930800,2024-07-04,Central,Home & Kitchen,Air Fryer,John Herman,3,111.88,0.0,335.64
+930801,2024-07-10,South,Home & Kitchen,Air Fryer,Nathan Brooks,4,123.81,0.05,470.48
+930802,2024-07-07,Central,Home & Kitchen,Air Fryer,Isaiah Carter,2,88.02,0.0,176.04
+930803,2024-07-26,South,Home & Kitchen,Air Fryer,Monica Ward,3,59.83,0.05,170.52
+930804,2024-07-20,North,Home & Kitchen,Air Fryer,John Herman,2,75.5,0.0,151.0
+930805,2024-07-24,East,Home & Kitchen,Air Fryer,Angelica Castro,1,63.38,0.0,63.38
+930806,2024-07-24,Central,Home & Kitchen,Air Fryer,Jennifer Martin,2,124.36,0.0,248.72
+930807,2024-07-08,Central,Home & Kitchen,Air Fryer,Nathan Brooks,2,72.77,0.0,145.54
+930808,2024-07-02,East,Home & Kitchen,Air Fryer,Joshua Molina,3,55.72,0.0,167.16
+930809,2024-07-25,West,Home & Kitchen,Air Fryer,Jennifer Martin,1,63.51,0.05,60.33
+930810,2024-07-02,West,Home & Kitchen,Air Fryer,Steven Kramer,5,94.54,0.1,425.43
+930811,2024-07-14,West,Home & Kitchen,Air Fryer,Sarah Harris,1,79.66,0.0,79.66
+930812,2024-07-30,South,Home & Kitchen,Air Fryer,Joshua Molina,1,104.86,0.0,104.86
+930813,2024-07-10,West,Home & Kitchen,Air Fryer,John Herman,1,104.55,0.0,104.55
+930814,2024-07-15,Central,Home & Kitchen,Air Fryer,Steven Kramer,2,92.25,0.0,184.5
+930815,2024-07-19,Central,Home & Kitchen,Air Fryer,John Herman,2,77.66,0.05,147.55
+930816,2024-07-31,North,Home & Kitchen,Air Fryer,John Herman,2,118.88,0.0,237.76
+930817,2024-07-27,West,Home & Kitchen,Air Fryer,Jennifer Martin,3,99.53,0.0,298.59
+930818,2024-07-18,West,Home & Kitchen,Air Fryer,Nathan Brooks,1,97.05,0.15,82.49
+930819,2024-07-27,West,Home & Kitchen,Air Fryer,Sabrina Larsen,1,40.02,0.0,40.02
+930820,2024-07-22,West,Home & Kitchen,Air Fryer,Amber Dillon,4,69.89,0.0,279.56
+930821,2024-07-20,East,Home & Kitchen,Air Fryer,Amber Dillon,1,109.83,0.0,109.83
+930822,2024-07-21,Central,Home & Kitchen,Air Fryer,Monica Ward,1,106.65,0.0,106.65
+930823,2024-07-28,North,Home & Kitchen,Air Fryer,Nathan Brooks,4,102.24,0.0,408.96
+930824,2024-07-23,South,Home & Kitchen,Air Fryer,Steven Kramer,1,66.95,0.05,63.6
+930825,2024-07-18,West,Home & Kitchen,Air Fryer,Amber Dillon,1,123.28,0.05,117.12
+930826,2024-07-29,South,Home & Kitchen,Air Fryer,Steven Ramsey,3,124.89,0.0,374.67

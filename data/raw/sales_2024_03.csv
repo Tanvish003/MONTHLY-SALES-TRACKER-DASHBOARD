@@ -1,0 +1,551 @@
+OrderID,OrderDate,Region,ProductCategory,ProductName,SalesRep,Quantity,UnitPrice,DiscountPct,Revenue
+508079,2024-03-23,South,Electronics,Wireless Mouse,Chris Curtis,4,19.47,0.05,73.99
+508080,2024-03-09,Central,Electronics,Wireless Mouse,Chris Curtis,1,24.83,0.15,21.11
+508081,2024-03-23,South,Electronics,Wireless Mouse,Catherine Perkins,1,21.65,0.0,21.65
+508082,2024-03-24,West,Electronics,Wireless Mouse,Jacqueline Kelley,2,32.08,0.0,64.16
+508083,2024-03-10,Central,Electronics,Wireless Mouse,Scott Roberts,2,25.69,0.0,51.38
+508084,2024-03-28,East,Electronics,Wireless Mouse,Jacqueline Kelley,2,26.68,0.0,53.36
+508085,2024-03-17,East,Electronics,Wireless Mouse,Chris Curtis,2,27.77,0.0,55.54
+508086,2024-03-31,East,Electronics,Wireless Mouse,Benjamin Davis,2,33.85,0.05,64.32
+508087,2024-03-27,North,Electronics,Wireless Mouse,Anthony Harris,1,33.02,0.1,29.72
+508088,2024-03-24,West,Electronics,Wireless Mouse,Jessica Edwards,4,22.01,0.0,88.04
+508089,2024-03-22,North,Electronics,Wireless Mouse,Benjamin Davis,3,20.11,0.0,60.33
+508090,2024-03-17,East,Electronics,Wireless Mouse,Jacqueline Kelley,5,32.64,0.0,163.2
+508091,2024-03-31,North,Electronics,Wireless Mouse,Jody Evans,1,27.55,0.0,27.55
+508092,2024-03-06,Central,Electronics,Wireless Mouse,Bruce Parker,1,27.31,0.0,27.31
+508093,2024-03-05,Central,Electronics,Wireless Mouse,Mark Meza,4,26.63,0.05,101.19
+508094,2024-03-03,West,Electronics,Mechanical Keyboard,Scott Roberts,2,47.31,0.05,89.89
+508095,2024-03-24,East,Electronics,Mechanical Keyboard,Catherine Perkins,3,89.61,0.0,268.83
+508096,2024-03-05,Central,Electronics,Mechanical Keyboard,Jennifer Cherry,1,67.02,0.05,63.67
+508097,2024-03-12,Central,Electronics,Mechanical Keyboard,Jessica Edwards,4,63.91,0.05,242.86
+508098,2024-03-27,East,Electronics,Mechanical Keyboard,Jessica Edwards,1,46.31,0.0,46.31
+508099,2024-03-23,North,Electronics,Mechanical Keyboard,Ronald Martinez,1,79.5,0.0,79.5
+508100,2024-03-15,North,Electronics,Mechanical Keyboard,Bruce Parker,2,84.8,0.0,169.6
+508101,2024-03-14,West,Electronics,Mechanical Keyboard,Benjamin Davis,3,55.71,0.0,167.13
+508102,2024-03-26,West,Electronics,Mechanical Keyboard,Ronald Martinez,2,85.01,0.0,170.02
+508103,2024-03-22,Central,Electronics,Mechanical Keyboard,Jacqueline Kelley,4,77.04,0.0,308.16
+508104,2024-03-21,East,Electronics,Mechanical Keyboard,Bruce Parker,1,57.03,0.1,51.33
+508105,2024-03-11,Central,Electronics,Mechanical Keyboard,Jennifer Cherry,2,77.88,0.0,155.76
+508106,2024-03-17,East,Electronics,Mechanical Keyboard,Joshua Diaz,1,48.52,0.0,48.52
+508107,2024-03-27,East,Electronics,Mechanical Keyboard,Jessica Edwards,3,61.7,0.0,185.1
+508108,2024-03-03,Central,Electronics,Mechanical Keyboard,Jacqueline Kelley,3,61.22,0.0,183.66
+508109,2024-03-24,East,Electronics,Mechanical Keyboard,Bruce Parker,1,88.9,0.0,88.9
+508110,2024-03-09,West,Electronics,Mechanical Keyboard,Jessica Edwards,1,66.67,0.05,63.34
+508111,2024-03-18,North,Electronics,Mechanical Keyboard,Chris Curtis,4,83.08,0.0,332.32
+508112,2024-03-19,South,Electronics,Mechanical Keyboard,Catherine Perkins,1,66.1,0.0,66.1
+508113,2024-03-07,East,Electronics,Mechanical Keyboard,Benjamin Davis,3,74.63,0.0,223.89
+508114,2024-03-05,South,Electronics,Mechanical Keyboard,Jacqueline Kelley,1,51.66,0.0,51.66
+508115,2024-03-17,Central,Electronics,Mechanical Keyboard,Joshua Diaz,2,76.29,0.05,144.95
+508116,2024-03-11,Central,Electronics,Mechanical Keyboard,Mark Meza,2,58.63,0.05,111.4
+508117,2024-03-08,East,Electronics,Mechanical Keyboard,Jacqueline Kelley,1,64.8,0.1,58.32
+508118,2024-03-30,North,Electronics,Mechanical Keyboard,Jacqueline Kelley,1,89.7,0.0,89.7
+508119,2024-03-08,Central,Electronics,Mechanical Keyboard,Jody Evans,2,66.27,0.15,112.66
+508120,2024-03-05,South,Electronics,Mechanical Keyboard,Scott Roberts,4,77.61,0.0,310.44
+508121,2024-03-02,West,Electronics,Mechanical Keyboard,Jody Evans,2,65.76,0.1,118.37
+508122,2024-03-07,South,Electronics,Mechanical Keyboard,Joshua Diaz,5,72.96,0.0,364.8
+508123,2024-03-20,Central,Electronics,Mechanical Keyboard,Scott Roberts,1,65.52,0.0,65.52
+508124,2024-03-14,West,Electronics,Mechanical Keyboard,Anthony Harris,4,56.12,0.0,224.48
+508125,2024-03-07,South,Electronics,Mechanical Keyboard,Jennifer Cherry,4,56.94,0.0,227.76
+508126,2024-03-19,Central,Electronics,Mechanical Keyboard,Benjamin Davis,1,47.74,0.0,47.74
+508127,2024-03-25,West,Electronics,Mechanical Keyboard,Anthony Harris,1,69.62,0.1,62.66
+508128,2024-03-02,North,Electronics,Mechanical Keyboard,Benjamin Davis,1,72.11,0.0,72.11
+508129,2024-03-19,West,Electronics,Mechanical Keyboard,Scott Roberts,1,47.54,0.0,47.54
+508130,2024-03-25,East,Electronics,Mechanical Keyboard,Chris Curtis,5,46.2,0.0,231.0
+508131,2024-03-24,South,Electronics,Mechanical Keyboard,Jody Evans,4,59.18,0.0,236.72
+508132,2024-03-10,South,Electronics,Mechanical Keyboard,Jody Evans,5,53.5,0.0,267.5
+508133,2024-03-05,South,Electronics,Mechanical Keyboard,Jordan Johnson,1,58.4,0.0,58.4
+508134,2024-03-27,Central,Electronics,Mechanical Keyboard,Catherine Perkins,3,87.84,0.05,250.34
+508135,2024-03-01,West,Electronics,Mechanical Keyboard,Jessica Edwards,4,68.09,0.0,272.36
+508136,2024-03-18,Central,Electronics,Mechanical Keyboard,Joshua Diaz,5,89.54,0.0,447.7
+508137,2024-03-19,East,Electronics,Mechanical Keyboard,Mark Meza,1,65.24,0.0,65.24
+508138,2024-03-16,Central,Electronics,Mechanical Keyboard,Scott Roberts,2,74.73,0.1,134.51
+508139,2024-03-08,West,Electronics,Mechanical Keyboard,Jennifer Cherry,1,50.31,0.0,50.31
+508140,2024-03-12,East,Electronics,Mechanical Keyboard,Scott Roberts,4,59.64,0.0,238.56
+508141,2024-03-24,Central,Electronics,Mechanical Keyboard,Jordan Johnson,1,76.48,0.0,76.48
+508142,2024-03-19,Central,Electronics,Mechanical Keyboard,Jody Evans,4,53.41,0.05,202.96
+508143,2024-03-15,North,Electronics,Mechanical Keyboard,Mark Meza,1,75.93,0.0,75.93
+508144,2024-03-24,South,Electronics,Mechanical Keyboard,Mark Meza,1,48.4,0.0,48.4
+508145,2024-03-31,East,Electronics,Mechanical Keyboard,Bruce Parker,1,60.59,0.05,57.56
+508146,2024-03-28,South,Electronics,Mechanical Keyboard,Scott Roberts,1,79.03,0.05,75.08
+508147,2024-03-18,North,Electronics,Mechanical Keyboard,Benjamin Davis,3,52.82,0.0,158.46
+508148,2024-03-10,South,Electronics,27in Monitor,Jessica Edwards,1,233.36,0.0,233.36
+508149,2024-03-06,West,Electronics,27in Monitor,Scott Roberts,5,158.55,0.0,792.75
+508150,2024-03-08,West,Electronics,27in Monitor,Jacqueline Kelley,4,191.35,0.0,765.4
+508151,2024-03-28,East,Electronics,27in Monitor,Anthony Harris,2,171.37,0.0,342.74
+508152,2024-03-01,North,Electronics,27in Monitor,Catherine Perkins,4,258.98,0.0,1035.92
+508153,2024-03-15,West,Electronics,27in Monitor,Ronald Martinez,1,200.17,0.1,180.15
+508154,2024-03-02,Central,Electronics,27in Monitor,Chris Curtis,1,236.94,0.0,236.94
+508155,2024-03-22,Central,Electronics,27in Monitor,Chris Curtis,1,246.85,0.0,246.85
+508156,2024-03-13,East,Electronics,27in Monitor,Catherine Perkins,2,167.31,0.1,301.16
+508157,2024-03-10,North,Electronics,27in Monitor,Jennifer Cherry,4,253.24,0.0,1012.96
+508158,2024-03-10,West,Electronics,27in Monitor,Benjamin Davis,3,232.63,0.0,697.89
+508159,2024-03-08,South,Electronics,27in Monitor,Chris Curtis,1,161.25,0.05,153.19
+508160,2024-03-16,West,Electronics,27in Monitor,Benjamin Davis,1,150.75,0.1,135.68
+508161,2024-03-02,North,Electronics,27in Monitor,Jessica Edwards,2,220.31,0.0,440.62
+508162,2024-03-26,North,Electronics,27in Monitor,Benjamin Davis,5,153.6,0.0,768.0
+508163,2024-03-01,East,Electronics,27in Monitor,Jordan Johnson,2,203.54,0.1,366.37
+508164,2024-03-06,South,Electronics,27in Monitor,Ronald Martinez,3,255.35,0.0,766.05
+508165,2024-03-09,West,Electronics,27in Monitor,Jordan Johnson,1,190.59,0.0,190.59
+508166,2024-03-10,North,Electronics,27in Monitor,Jacqueline Kelley,1,184.67,0.0,184.67
+508167,2024-03-28,North,Electronics,27in Monitor,Jody Evans,1,200.69,0.0,200.69
+508168,2024-03-07,North,Electronics,27in Monitor,Catherine Perkins,3,170.91,0.1,461.46
+508169,2024-03-18,East,Electronics,27in Monitor,Jordan Johnson,2,203.02,0.0,406.04
+508170,2024-03-24,Central,Electronics,27in Monitor,Scott Roberts,1,224.95,0.0,224.95
+508171,2024-03-18,Central,Electronics,27in Monitor,Benjamin Davis,1,228.9,0.05,217.46
+508172,2024-03-24,North,Electronics,27in Monitor,Scott Roberts,5,173.76,0.05,825.36
+508173,2024-03-25,Central,Electronics,27in Monitor,Joshua Diaz,4,156.73,0.0,626.92
+508174,2024-03-14,North,Electronics,27in Monitor,Scott Roberts,2,244.49,0.0,488.98
+508175,2024-03-26,East,Electronics,27in Monitor,Jessica Edwards,1,189.23,0.0,189.23
+508176,2024-03-26,West,Electronics,27in Monitor,Benjamin Davis,1,237.03,0.0,237.03
+508177,2024-03-30,South,Electronics,27in Monitor,Jacqueline Kelley,5,142.86,0.0,714.3
+508178,2024-03-02,Central,Electronics,27in Monitor,Chris Curtis,3,238.2,0.0,714.6
+508179,2024-03-11,West,Electronics,27in Monitor,Ronald Martinez,5,178.87,0.1,804.92
+508180,2024-03-13,West,Electronics,27in Monitor,Ronald Martinez,1,205.3,0.15,174.5
+508181,2024-03-12,East,Electronics,27in Monitor,Joshua Diaz,3,252.65,0.05,720.05
+508182,2024-03-05,East,Electronics,27in Monitor,Chris Curtis,1,147.37,0.0,147.37
+508183,2024-03-27,Central,Electronics,27in Monitor,Jacqueline Kelley,1,170.87,0.05,162.33
+508184,2024-03-12,North,Electronics,27in Monitor,Benjamin Davis,3,155.36,0.0,466.08
+508185,2024-03-14,South,Electronics,27in Monitor,Jody Evans,1,199.33,0.0,199.33
+508186,2024-03-11,East,Electronics,Bluetooth Speaker,Joshua Diaz,4,48.9,0.0,195.6
+508187,2024-03-02,West,Electronics,Bluetooth Speaker,Mark Meza,3,33.91,0.05,96.64
+508188,2024-03-31,South,Electronics,Bluetooth Speaker,Chris Curtis,4,50.98,0.0,203.92
+508189,2024-03-06,North,Electronics,Bluetooth Speaker,Scott Roberts,3,65.9,0.05,187.82
+508190,2024-03-21,East,Electronics,Bluetooth Speaker,Scott Roberts,2,50.37,0.0,100.74
+508191,2024-03-04,Central,Electronics,Bluetooth Speaker,Jessica Edwards,3,60.69,0.0,182.07
+508192,2024-03-15,North,Electronics,Bluetooth Speaker,Jennifer Cherry,3,47.74,0.0,143.22
+508193,2024-03-08,Central,Electronics,Bluetooth Speaker,Scott Roberts,1,54.09,0.0,54.09
+508194,2024-03-13,East,Electronics,Bluetooth Speaker,Bruce Parker,1,58.32,0.0,58.32
+508195,2024-03-14,Central,Electronics,Bluetooth Speaker,Jessica Edwards,2,31.39,0.0,62.78
+508196,2024-03-31,South,Electronics,Bluetooth Speaker,Scott Roberts,2,64.22,0.05,122.02
+508197,2024-03-13,South,Electronics,Bluetooth Speaker,Mark Meza,1,72.18,0.0,72.18
+508198,2024-03-01,East,Electronics,Bluetooth Speaker,Ronald Martinez,1,56.68,0.15,48.18
+508199,2024-03-31,West,Electronics,Bluetooth Speaker,Anthony Harris,3,51.36,0.0,154.08
+508200,2024-03-13,South,Electronics,Bluetooth Speaker,Anthony Harris,1,49.16,0.0,49.16
+508201,2024-03-15,Central,Electronics,Bluetooth Speaker,Bruce Parker,3,73.57,0.0,220.71
+508202,2024-03-04,North,Electronics,Bluetooth Speaker,Bruce Parker,1,55.96,0.05,53.16
+508203,2024-03-02,East,Electronics,Bluetooth Speaker,Ronald Martinez,4,47.2,0.0,188.8
+508204,2024-03-08,West,Electronics,Bluetooth Speaker,Jacqueline Kelley,1,38.36,0.1,34.52
+508205,2024-03-27,North,Electronics,Bluetooth Speaker,Bruce Parker,1,43.9,0.0,43.9
+508206,2024-03-30,West,Electronics,Bluetooth Speaker,Catherine Perkins,1,73.81,0.0,73.81
+508207,2024-03-27,East,Electronics,Bluetooth Speaker,Jacqueline Kelley,2,35.6,0.1,64.08
+508208,2024-03-25,South,Electronics,Bluetooth Speaker,Jordan Johnson,1,45.45,0.0,45.45
+508209,2024-03-08,Central,Electronics,Bluetooth Speaker,Ronald Martinez,5,51.02,0.1,229.59
+508210,2024-03-29,West,Electronics,Bluetooth Speaker,Ronald Martinez,1,34.53,0.1,31.08
+508211,2024-03-27,Central,Electronics,Bluetooth Speaker,Chris Curtis,2,71.03,0.0,142.06
+508212,2024-03-24,East,Electronics,Bluetooth Speaker,Catherine Perkins,4,41.56,0.0,166.24
+508213,2024-03-20,Central,Electronics,Bluetooth Speaker,Jessica Edwards,5,31.72,0.0,158.6
+508214,2024-03-19,Central,Electronics,Bluetooth Speaker,Jennifer Cherry,2,39.75,0.0,79.5
+508215,2024-03-27,Central,Electronics,Bluetooth Speaker,Bruce Parker,4,41.41,0.15,140.79
+508216,2024-03-01,North,Electronics,Bluetooth Speaker,Anthony Harris,1,62.09,0.1,55.88
+508217,2024-03-22,South,Electronics,Bluetooth Speaker,Joshua Diaz,5,71.65,0.0,358.25
+508218,2024-03-14,West,Electronics,Bluetooth Speaker,Benjamin Davis,1,36.59,0.0,36.59
+508219,2024-03-10,South,Electronics,Bluetooth Speaker,Jody Evans,2,33.11,0.0,66.22
+508220,2024-03-27,East,Electronics,Bluetooth Speaker,Jordan Johnson,2,55.01,0.0,110.02
+508221,2024-03-19,South,Electronics,Bluetooth Speaker,Chris Curtis,1,62.38,0.0,62.38
+508222,2024-03-05,Central,Electronics,Bluetooth Speaker,Joshua Diaz,1,58.39,0.0,58.39
+508223,2024-03-15,East,Electronics,Bluetooth Speaker,Bruce Parker,3,45.14,0.1,121.88
+508224,2024-03-02,East,Electronics,Bluetooth Speaker,Bruce Parker,1,58.39,0.0,58.39
+508225,2024-03-05,Central,Electronics,Bluetooth Speaker,Anthony Harris,1,60.57,0.0,60.57
+508226,2024-03-22,North,Electronics,Bluetooth Speaker,Benjamin Davis,2,68.75,0.1,123.75
+508227,2024-03-10,East,Electronics,Bluetooth Speaker,Joshua Diaz,2,73.57,0.05,139.78
+508228,2024-03-23,East,Electronics,Bluetooth Speaker,Benjamin Davis,1,44.9,0.0,44.9
+508229,2024-03-24,Central,Electronics,Bluetooth Speaker,Jennifer Cherry,1,64.36,0.1,57.92
+508230,2024-03-21,North,Electronics,Bluetooth Speaker,Jessica Edwards,4,66.18,0.0,264.72
+508231,2024-03-07,South,Electronics,Bluetooth Speaker,Mark Meza,1,62.68,0.0,62.68
+508232,2024-03-20,East,Electronics,Bluetooth Speaker,Jessica Edwards,1,31.32,0.0,31.32
+508233,2024-03-04,North,Electronics,Bluetooth Speaker,Jody Evans,2,71.34,0.0,142.68
+508234,2024-03-25,North,Electronics,Bluetooth Speaker,Ronald Martinez,2,73.55,0.0,147.1
+508235,2024-03-29,Central,Electronics,Bluetooth Speaker,Jody Evans,1,71.59,0.0,71.59
+508236,2024-03-02,North,Electronics,Bluetooth Speaker,Scott Roberts,4,39.25,0.15,133.45
+508237,2024-03-18,South,Electronics,Bluetooth Speaker,Catherine Perkins,2,48.15,0.05,91.48
+508238,2024-03-06,East,Furniture,Office Chair,Joshua Diaz,2,90.57,0.0,181.14
+508239,2024-03-12,North,Furniture,Office Chair,Mark Meza,2,209.34,0.0,418.68
+508240,2024-03-15,East,Furniture,Office Chair,Chris Curtis,1,160.32,0.0,160.32
+508241,2024-03-03,South,Furniture,Office Chair,Jacqueline Kelley,1,104.37,0.0,104.37
+508242,2024-03-06,West,Furniture,Office Chair,Joshua Diaz,2,129.47,0.0,258.94
+508243,2024-03-20,North,Furniture,Office Chair,Mark Meza,5,194.22,0.15,825.44
+508244,2024-03-14,North,Furniture,Office Chair,Jessica Edwards,1,182.19,0.0,182.19
+508245,2024-03-18,West,Furniture,Office Chair,Chris Curtis,1,141.67,0.0,141.67
+508246,2024-03-28,South,Furniture,Office Chair,Jennifer Cherry,1,119.17,0.0,119.17
+508247,2024-03-26,West,Furniture,Office Chair,Ronald Martinez,1,155.23,0.0,155.23
+508248,2024-03-19,North,Furniture,Office Chair,Jacqueline Kelley,3,165.35,0.1,446.44
+508249,2024-03-16,North,Furniture,Office Chair,Jacqueline Kelley,1,180.17,0.05,171.16
+508250,2024-03-30,Central,Furniture,Office Chair,Jessica Edwards,5,215.05,0.0,1075.25
+508251,2024-03-18,North,Furniture,Office Chair,Chris Curtis,1,170.02,0.05,161.52
+508252,2024-03-07,South,Furniture,Office Chair,Bruce Parker,4,91.65,0.0,366.6
+508253,2024-03-06,West,Furniture,Office Chair,Jordan Johnson,5,132.66,0.0,663.3
+508254,2024-03-14,South,Furniture,Office Chair,Jody Evans,1,219.74,0.0,219.74
+508255,2024-03-14,West,Furniture,Office Chair,Chris Curtis,4,118.39,0.0,473.56
+508256,2024-03-18,North,Furniture,Office Chair,Jessica Edwards,1,125.91,0.1,113.32
+508257,2024-03-08,North,Furniture,Office Chair,Anthony Harris,1,130.38,0.05,123.86
+508258,2024-03-08,South,Furniture,Office Chair,Scott Roberts,1,173.25,0.0,173.25
+508259,2024-03-12,Central,Furniture,Office Chair,Benjamin Davis,3,195.94,0.0,587.82
+508260,2024-03-13,West,Furniture,Office Chair,Jody Evans,3,98.19,0.0,294.57
+508261,2024-03-27,Central,Furniture,Office Chair,Joshua Diaz,1,130.6,0.0,130.6
+508262,2024-03-25,North,Furniture,Office Chair,Catherine Perkins,4,119.92,0.05,455.7
+508263,2024-03-12,South,Furniture,Office Chair,Jordan Johnson,5,94.77,0.15,402.77
+508264,2024-03-05,South,Furniture,Office Chair,Mark Meza,1,149.94,0.0,149.94
+508265,2024-03-11,West,Furniture,Office Chair,Jacqueline Kelley,2,197.75,0.0,395.5
+508266,2024-03-05,South,Furniture,Office Chair,Ronald Martinez,1,194.02,0.1,174.62
+508267,2024-03-11,South,Furniture,Office Chair,Benjamin Davis,1,111.73,0.0,111.73
+508268,2024-03-12,East,Furniture,Office Chair,Chris Curtis,1,94.41,0.15,80.25
+508269,2024-03-07,West,Furniture,Office Chair,Mark Meza,2,196.35,0.05,373.06
+508270,2024-03-01,Central,Furniture,Office Chair,Joshua Diaz,2,189.02,0.0,378.04
+508271,2024-03-12,Central,Furniture,Office Chair,Mark Meza,1,182.35,0.0,182.35
+508272,2024-03-18,East,Furniture,Office Chair,Jessica Edwards,2,105.05,0.0,210.1
+508273,2024-03-06,North,Furniture,Office Chair,Benjamin Davis,5,151.44,0.0,757.2
+508274,2024-03-07,West,Furniture,Office Chair,Jessica Edwards,1,137.95,0.0,137.95
+508275,2024-03-08,East,Furniture,Office Chair,Joshua Diaz,2,205.73,0.0,411.46
+508276,2024-03-06,East,Furniture,Office Chair,Benjamin Davis,2,204.0,0.05,387.6
+508277,2024-03-03,Central,Furniture,Office Chair,Mark Meza,3,94.28,0.0,282.84
+508278,2024-03-29,Central,Furniture,Office Chair,Scott Roberts,5,196.1,0.1,882.45
+508279,2024-03-17,Central,Furniture,Office Chair,Ronald Martinez,4,157.68,0.0,630.72
+508280,2024-03-31,Central,Furniture,Office Chair,Jordan Johnson,2,170.83,0.0,341.66
+508281,2024-03-01,Central,Furniture,Office Chair,Jessica Edwards,2,105.8,0.0,211.6
+508282,2024-03-06,South,Furniture,Office Chair,Jennifer Cherry,1,115.85,0.05,110.06
+508283,2024-03-22,Central,Furniture,Office Chair,Jacqueline Kelley,2,169.9,0.05,322.81
+508284,2024-03-10,East,Furniture,Office Chair,Jessica Edwards,2,212.89,0.0,425.78
+508285,2024-03-20,East,Furniture,Office Chair,Jessica Edwards,3,144.29,0.0,432.87
+508286,2024-03-03,Central,Furniture,Office Chair,Jacqueline Kelley,1,180.02,0.0,180.02
+508287,2024-03-19,North,Furniture,Office Chair,Scott Roberts,1,165.52,0.15,140.69
+508288,2024-03-06,North,Furniture,Office Chair,Scott Roberts,4,110.96,0.05,421.65
+508289,2024-03-18,East,Furniture,Office Chair,Chris Curtis,1,129.64,0.15,110.19
+508290,2024-03-15,South,Furniture,Office Chair,Jordan Johnson,1,139.35,0.0,139.35
+508291,2024-03-06,South,Furniture,Office Chair,Jordan Johnson,1,182.68,0.0,182.68
+508292,2024-03-25,West,Furniture,Office Chair,Anthony Harris,2,103.31,0.0,206.62
+508293,2024-03-11,East,Furniture,Office Chair,Scott Roberts,1,176.07,0.0,176.07
+508294,2024-03-04,East,Furniture,Office Chair,Scott Roberts,5,150.35,0.1,676.58
+508295,2024-03-06,North,Furniture,Office Chair,Bruce Parker,3,188.89,0.0,566.67
+508296,2024-03-10,Central,Furniture,Office Chair,Jody Evans,1,210.12,0.0,210.12
+508297,2024-03-11,Central,Furniture,Office Chair,Anthony Harris,1,100.2,0.05,95.19
+508298,2024-03-22,Central,Furniture,Office Chair,Jessica Edwards,4,218.94,0.0,875.76
+508299,2024-03-15,North,Furniture,Office Chair,Catherine Perkins,5,197.94,0.0,989.7
+508300,2024-03-06,East,Furniture,Office Chair,Catherine Perkins,1,198.82,0.0,198.82
+508301,2024-03-10,South,Furniture,Office Chair,Ronald Martinez,1,108.99,0.0,108.99
+508302,2024-03-31,South,Furniture,Office Chair,Scott Roberts,2,168.06,0.0,336.12
+508303,2024-03-15,West,Furniture,Office Chair,Scott Roberts,1,152.33,0.05,144.71
+508304,2024-03-31,North,Furniture,Office Chair,Scott Roberts,2,106.13,0.1,191.03
+508305,2024-03-15,West,Furniture,Office Chair,Jordan Johnson,1,208.44,0.0,208.44
+508306,2024-03-10,Central,Furniture,Office Chair,Ronald Martinez,3,216.52,0.05,617.08
+508307,2024-03-10,Central,Furniture,Office Chair,Bruce Parker,1,194.84,0.0,194.84
+508308,2024-03-29,East,Furniture,Office Chair,Jennifer Cherry,1,101.2,0.0,101.2
+508309,2024-03-06,South,Furniture,Office Chair,Scott Roberts,1,206.01,0.0,206.01
+508310,2024-03-24,North,Furniture,Office Chair,Chris Curtis,2,119.23,0.0,238.46
+508311,2024-03-10,East,Furniture,Office Chair,Scott Roberts,1,106.19,0.0,106.19
+508312,2024-03-07,East,Furniture,Office Chair,Scott Roberts,3,127.5,0.0,382.5
+508313,2024-03-26,Central,Furniture,Office Chair,Jordan Johnson,5,105.25,0.0,526.25
+508314,2024-03-19,South,Furniture,Office Chair,Joshua Diaz,1,111.2,0.05,105.64
+508315,2024-03-18,North,Furniture,Office Chair,Anthony Harris,5,215.32,0.1,968.94
+508316,2024-03-09,East,Furniture,Office Chair,Chris Curtis,1,202.21,0.0,202.21
+508317,2024-03-20,East,Furniture,Office Chair,Bruce Parker,1,217.42,0.1,195.68
+508318,2024-03-19,West,Furniture,Office Chair,Catherine Perkins,1,130.34,0.0,130.34
+508319,2024-03-31,East,Furniture,Office Chair,Jordan Johnson,1,192.01,0.1,172.81
+508320,2024-03-25,Central,Furniture,Standing Desk,Jessica Edwards,1,368.89,0.0,368.89
+508321,2024-03-28,Central,Furniture,Standing Desk,Jody Evans,1,260.2,0.1,234.18
+508322,2024-03-01,Central,Furniture,Standing Desk,Ronald Martinez,1,187.61,0.0,187.61
+508323,2024-03-07,West,Furniture,Standing Desk,Joshua Diaz,5,292.11,0.0,1460.55
+508324,2024-03-21,West,Furniture,Standing Desk,Chris Curtis,5,330.82,0.0,1654.1
+508325,2024-03-16,West,Furniture,Standing Desk,Benjamin Davis,1,157.98,0.0,157.98
+508326,2024-03-04,Central,Furniture,Standing Desk,Jennifer Cherry,3,299.59,0.0,898.77
+508327,2024-03-31,West,Furniture,Standing Desk,Jody Evans,4,211.51,0.15,719.13
+508328,2024-03-14,East,Furniture,Standing Desk,Benjamin Davis,4,249.84,0.0,999.36
+508329,2024-03-15,West,Furniture,Standing Desk,Jody Evans,3,287.69,0.1,776.76
+508330,2024-03-30,South,Furniture,Standing Desk,Chris Curtis,3,224.7,0.15,572.98
+508331,2024-03-03,Central,Furniture,Standing Desk,Jody Evans,3,290.71,0.0,872.13
+508332,2024-03-01,North,Furniture,Standing Desk,Joshua Diaz,2,154.61,0.0,309.22
+508333,2024-03-17,East,Furniture,Standing Desk,Scott Roberts,2,340.34,0.0,680.68
+508334,2024-03-19,North,Furniture,Standing Desk,Bruce Parker,4,365.96,0.0,1463.84
+508335,2024-03-10,West,Furniture,Standing Desk,Jessica Edwards,1,356.75,0.0,356.75
+508336,2024-03-06,North,Furniture,Standing Desk,Jacqueline Kelley,1,160.26,0.0,160.26
+508337,2024-03-15,West,Furniture,Standing Desk,Jessica Edwards,1,356.2,0.0,356.2
+508338,2024-03-06,South,Furniture,Standing Desk,Jody Evans,1,196.96,0.1,177.26
+508339,2024-03-10,East,Furniture,Standing Desk,Jennifer Cherry,4,340.67,0.0,1362.68
+508340,2024-03-08,South,Furniture,Standing Desk,Mark Meza,3,350.64,0.0,1051.92
+508341,2024-03-12,North,Furniture,Standing Desk,Chris Curtis,4,205.65,0.0,822.6
+508342,2024-03-15,West,Furniture,Standing Desk,Jordan Johnson,4,256.66,0.0,1026.64
+508343,2024-03-01,North,Furniture,Standing Desk,Jody Evans,1,215.43,0.05,204.66
+508344,2024-03-10,East,Furniture,Standing Desk,Catherine Perkins,1,197.24,0.0,197.24
+508345,2024-03-13,East,Furniture,Standing Desk,Anthony Harris,1,204.31,0.1,183.88
+508346,2024-03-19,Central,Furniture,Standing Desk,Jody Evans,2,234.95,0.05,446.4
+508347,2024-03-16,North,Furniture,Standing Desk,Anthony Harris,1,259.96,0.0,259.96
+508348,2024-03-26,North,Furniture,Standing Desk,Jacqueline Kelley,3,191.2,0.0,573.6
+508349,2024-03-08,South,Furniture,Standing Desk,Bruce Parker,1,203.23,0.15,172.75
+508350,2024-03-28,West,Furniture,Standing Desk,Bruce Parker,4,350.05,0.0,1400.2
+508351,2024-03-24,South,Furniture,Standing Desk,Joshua Diaz,5,187.72,0.0,938.6
+508352,2024-03-01,South,Furniture,Standing Desk,Joshua Diaz,3,167.94,0.0,503.82
+508353,2024-03-23,West,Furniture,Standing Desk,Jessica Edwards,1,168.86,0.0,168.86
+508354,2024-03-28,Central,Furniture,Standing Desk,Catherine Perkins,1,343.05,0.0,343.05
+508355,2024-03-21,Central,Furniture,Standing Desk,Jacqueline Kelley,4,264.08,0.0,1056.32
+508356,2024-03-19,North,Furniture,Standing Desk,Jody Evans,1,173.87,0.0,173.87
+508357,2024-03-12,West,Furniture,Standing Desk,Jordan Johnson,1,225.18,0.0,225.18
+508358,2024-03-03,West,Furniture,Standing Desk,Catherine Perkins,2,364.04,0.0,728.08
+508359,2024-03-26,East,Furniture,Standing Desk,Ronald Martinez,1,218.95,0.0,218.95
+508360,2024-03-28,West,Furniture,Standing Desk,Jessica Edwards,1,219.46,0.0,219.46
+508361,2024-03-31,South,Furniture,Standing Desk,Anthony Harris,3,298.53,0.0,895.59
+508362,2024-03-19,East,Furniture,Standing Desk,Benjamin Davis,2,188.8,0.1,339.84
+508363,2024-03-14,East,Furniture,Standing Desk,Joshua Diaz,2,353.76,0.05,672.14
+508364,2024-03-13,North,Furniture,Standing Desk,Ronald Martinez,2,159.79,0.0,319.58
+508365,2024-03-17,South,Furniture,Standing Desk,Jody Evans,4,311.14,0.0,1244.56
+508366,2024-03-24,East,Furniture,Standing Desk,Bruce Parker,1,163.03,0.05,154.88
+508367,2024-03-29,East,Furniture,Standing Desk,Bruce Parker,1,349.44,0.05,331.97
+508368,2024-03-16,Central,Furniture,Standing Desk,Mark Meza,2,171.55,0.0,343.1
+508369,2024-03-14,West,Furniture,Standing Desk,Chris Curtis,1,274.37,0.1,246.93
+508370,2024-03-25,West,Furniture,Desk Lamp,Jessica Edwards,1,35.73,0.0,35.73
+508371,2024-03-14,East,Furniture,Desk Lamp,Joshua Diaz,1,26.21,0.0,26.21
+508372,2024-03-28,Central,Furniture,Desk Lamp,Catherine Perkins,1,26.78,0.0,26.78
+508373,2024-03-10,East,Furniture,Desk Lamp,Jennifer Cherry,2,34.88,0.0,69.76
+508374,2024-03-24,North,Furniture,Desk Lamp,Jordan Johnson,1,29.1,0.0,29.1
+508375,2024-03-24,North,Furniture,Desk Lamp,Jennifer Cherry,1,15.93,0.05,15.13
+508376,2024-03-03,Central,Furniture,Desk Lamp,Mark Meza,2,42.1,0.05,79.99
+508377,2024-03-12,East,Furniture,Desk Lamp,Mark Meza,4,22.28,0.0,89.12
+508378,2024-03-06,Central,Furniture,Desk Lamp,Jessica Edwards,2,19.39,0.0,38.78
+508379,2024-03-05,Central,Furniture,Desk Lamp,Ronald Martinez,2,15.28,0.0,30.56
+508380,2024-03-18,South,Furniture,Desk Lamp,Jessica Edwards,1,28.52,0.05,27.09
+508381,2024-03-17,East,Furniture,Desk Lamp,Jordan Johnson,1,40.4,0.0,40.4
+508382,2024-03-01,East,Furniture,Desk Lamp,Mark Meza,4,21.85,0.0,87.4
+508383,2024-03-13,West,Furniture,Desk Lamp,Jordan Johnson,1,43.3,0.0,43.3
+508384,2024-03-01,East,Furniture,Desk Lamp,Jessica Edwards,3,30.41,0.0,91.23
+508385,2024-03-31,East,Furniture,Desk Lamp,Chris Curtis,2,34.67,0.0,69.34
+508386,2024-03-23,West,Furniture,Desk Lamp,Bruce Parker,4,38.97,0.0,155.88
+508387,2024-03-06,East,Furniture,Desk Lamp,Jacqueline Kelley,1,23.45,0.0,23.45
+508388,2024-03-31,West,Furniture,Desk Lamp,Jennifer Cherry,3,43.62,0.1,117.77
+508389,2024-03-15,East,Furniture,Desk Lamp,Jacqueline Kelley,3,41.14,0.0,123.42
+508390,2024-03-03,West,Furniture,Desk Lamp,Jody Evans,4,39.76,0.0,159.04
+508391,2024-03-12,East,Furniture,Desk Lamp,Bruce Parker,1,26.78,0.1,24.1
+508392,2024-03-03,South,Furniture,Desk Lamp,Mark Meza,1,41.38,0.1,37.24
+508393,2024-03-09,West,Furniture,Desk Lamp,Catherine Perkins,2,36.9,0.0,73.8
+508394,2024-03-07,East,Furniture,Desk Lamp,Jessica Edwards,3,28.0,0.0,84.0
+508395,2024-03-20,West,Furniture,Desk Lamp,Anthony Harris,1,37.65,0.1,33.88
+508396,2024-03-09,North,Furniture,Desk Lamp,Jody Evans,3,21.38,0.0,64.14
+508397,2024-03-07,Central,Furniture,Desk Lamp,Jacqueline Kelley,1,28.1,0.0,28.1
+508398,2024-03-31,North,Furniture,Desk Lamp,Ronald Martinez,1,27.25,0.1,24.52
+508399,2024-03-26,North,Furniture,Desk Lamp,Jody Evans,1,36.38,0.0,36.38
+508400,2024-03-31,South,Furniture,Desk Lamp,Jessica Edwards,5,33.89,0.0,169.45
+508401,2024-03-02,East,Furniture,Desk Lamp,Jody Evans,4,31.0,0.0,124.0
+508402,2024-03-16,East,Furniture,Desk Lamp,Joshua Diaz,3,39.29,0.05,111.98
+508403,2024-03-18,East,Furniture,Desk Lamp,Benjamin Davis,2,40.07,0.0,80.14
+508404,2024-03-13,West,Furniture,Desk Lamp,Benjamin Davis,1,44.83,0.0,44.83
+508405,2024-03-02,North,Furniture,Desk Lamp,Jody Evans,3,38.79,0.15,98.91
+508406,2024-03-24,Central,Furniture,Desk Lamp,Jennifer Cherry,4,26.16,0.0,104.64
+508407,2024-03-12,South,Furniture,Desk Lamp,Jessica Edwards,1,40.46,0.0,40.46
+508408,2024-03-20,North,Furniture,Desk Lamp,Chris Curtis,2,23.19,0.05,44.06
+508409,2024-03-08,East,Furniture,Desk Lamp,Mark Meza,1,27.27,0.05,25.91
+508410,2024-03-22,West,Furniture,Desk Lamp,Jody Evans,1,21.35,0.0,21.35
+508411,2024-03-05,West,Furniture,Desk Lamp,Jacqueline Kelley,1,18.61,0.0,18.61
+508412,2024-03-22,West,Furniture,Desk Lamp,Ronald Martinez,1,29.16,0.0,29.16
+508413,2024-03-19,North,Furniture,Desk Lamp,Ronald Martinez,1,37.0,0.1,33.3
+508414,2024-03-18,South,Furniture,Desk Lamp,Benjamin Davis,2,19.39,0.05,36.84
+508415,2024-03-28,Central,Furniture,Desk Lamp,Joshua Diaz,2,26.68,0.05,50.69
+508416,2024-03-11,Central,Furniture,Desk Lamp,Ronald Martinez,1,21.47,0.0,21.47
+508417,2024-03-31,East,Furniture,Desk Lamp,Bruce Parker,4,25.31,0.05,96.18
+508418,2024-03-17,South,Furniture,Desk Lamp,Benjamin Davis,1,22.19,0.0,22.19
+508419,2024-03-15,East,Furniture,Desk Lamp,Bruce Parker,1,25.24,0.0,25.24
+508420,2024-03-13,South,Furniture,Desk Lamp,Mark Meza,4,28.0,0.0,112.0
+508421,2024-03-04,North,Office Supplies,Printer Paper (Ream),Jessica Edwards,1,6.7,0.0,6.7
+508422,2024-03-29,West,Office Supplies,Printer Paper (Ream),Ronald Martinez,2,5.45,0.0,10.9
+508423,2024-03-09,South,Office Supplies,Printer Paper (Ream),Jennifer Cherry,1,7.26,0.0,7.26
+508424,2024-03-13,North,Office Supplies,Printer Paper (Ream),Mark Meza,1,5.97,0.05,5.67
+508425,2024-03-26,Central,Office Supplies,Printer Paper (Ream),Jacqueline Kelley,1,5.75,0.0,5.75
+508426,2024-03-18,East,Office Supplies,Printer Paper (Ream),Joshua Diaz,2,7.34,0.0,14.68
+508427,2024-03-27,East,Office Supplies,Printer Paper (Ream),Benjamin Davis,3,6.41,0.0,19.23
+508428,2024-03-15,East,Office Supplies,Printer Paper (Ream),Jacqueline Kelley,4,6.73,0.1,24.23
+508429,2024-03-10,West,Office Supplies,Printer Paper (Ream),Anthony Harris,3,5.88,0.1,15.88
+508430,2024-03-18,Central,Office Supplies,Printer Paper (Ream),Benjamin Davis,3,7.82,0.0,23.46
+508431,2024-03-30,Central,Office Supplies,Stapler,Mark Meza,1,10.42,0.0,10.42
+508432,2024-03-04,Central,Office Supplies,Stapler,Mark Meza,3,6.54,0.0,19.62
+508433,2024-03-12,Central,Office Supplies,Stapler,Jordan Johnson,4,8.7,0.0,34.8
+508434,2024-03-27,South,Office Supplies,Stapler,Jessica Edwards,3,7.38,0.0,22.14
+508435,2024-03-29,North,Office Supplies,Stapler,Jody Evans,2,10.38,0.1,18.68
+508436,2024-03-17,West,Office Supplies,Stapler,Jordan Johnson,1,9.52,0.05,9.04
+508437,2024-03-17,East,Office Supplies,Stapler,Jacqueline Kelley,2,6.89,0.1,12.4
+508438,2024-03-28,South,Office Supplies,Stapler,Ronald Martinez,3,10.72,0.05,30.55
+508439,2024-03-07,North,Office Supplies,Stapler,Jennifer Cherry,2,11.13,0.0,22.26
+508440,2024-03-25,South,Office Supplies,Stapler,Ronald Martinez,4,8.39,0.0,33.56
+508441,2024-03-25,East,Office Supplies,Stapler,Jordan Johnson,2,4.58,0.0,9.16
+508442,2024-03-28,East,Office Supplies,Stapler,Jody Evans,4,9.11,0.05,34.62
+508443,2024-03-30,East,Office Supplies,Stapler,Ronald Martinez,4,7.52,0.1,27.07
+508444,2024-03-19,East,Office Supplies,Stapler,Mark Meza,3,9.88,0.1,26.68
+508445,2024-03-29,Central,Office Supplies,Stapler,Jordan Johnson,4,5.06,0.05,19.23
+508446,2024-03-02,East,Office Supplies,Stapler,Anthony Harris,1,11.01,0.0,11.01
+508447,2024-03-12,West,Office Supplies,Stapler,Catherine Perkins,3,7.95,0.0,23.85
+508448,2024-03-14,West,Office Supplies,Stapler,Anthony Harris,3,9.21,0.0,27.63
+508449,2024-03-31,South,Office Supplies,Stapler,Jordan Johnson,1,8.2,0.05,7.79
+508450,2024-03-16,West,Office Supplies,Stapler,Jordan Johnson,4,8.3,0.0,33.2
+508451,2024-03-07,North,Office Supplies,Stapler,Mark Meza,1,9.13,0.0,9.13
+508452,2024-03-21,East,Office Supplies,Stapler,Jacqueline Kelley,5,11.29,0.0,56.45
+508453,2024-03-16,West,Office Supplies,Stapler,Scott Roberts,1,7.79,0.0,7.79
+508454,2024-03-30,Central,Office Supplies,Stapler,Jessica Edwards,1,5.35,0.0,5.35
+508455,2024-03-05,West,Office Supplies,Stapler,Benjamin Davis,3,9.46,0.0,28.38
+508456,2024-03-25,North,Office Supplies,Stapler,Catherine Perkins,4,7.92,0.0,31.68
+508457,2024-03-03,North,Office Supplies,Stapler,Jody Evans,2,5.57,0.0,11.14
+508458,2024-03-30,East,Office Supplies,Notebook Pack,Bruce Parker,2,14.34,0.0,28.68
+508459,2024-03-30,East,Office Supplies,Notebook Pack,Catherine Perkins,4,13.7,0.1,49.32
+508460,2024-03-11,North,Office Supplies,Notebook Pack,Jessica Edwards,3,8.92,0.0,26.76
+508461,2024-03-17,North,Office Supplies,Notebook Pack,Benjamin Davis,1,8.0,0.0,8.0
+508462,2024-03-30,West,Office Supplies,Notebook Pack,Catherine Perkins,1,5.99,0.0,5.99
+508463,2024-03-24,South,Office Supplies,Notebook Pack,Joshua Diaz,4,13.85,0.1,49.86
+508464,2024-03-03,East,Office Supplies,Notebook Pack,Scott Roberts,1,14.45,0.0,14.45
+508465,2024-03-25,North,Office Supplies,Notebook Pack,Bruce Parker,2,8.73,0.0,17.46
+508466,2024-03-06,Central,Office Supplies,Notebook Pack,Ronald Martinez,1,10.1,0.0,10.1
+508467,2024-03-11,West,Office Supplies,Notebook Pack,Scott Roberts,1,13.2,0.0,13.2
+508468,2024-03-19,Central,Office Supplies,Notebook Pack,Mark Meza,1,8.06,0.05,7.66
+508469,2024-03-07,South,Office Supplies,Notebook Pack,Jody Evans,4,14.27,0.0,57.08
+508470,2024-03-25,East,Office Supplies,Notebook Pack,Catherine Perkins,2,6.51,0.0,13.02
+508471,2024-03-13,Central,Office Supplies,Notebook Pack,Jacqueline Kelley,2,11.48,0.05,21.81
+508472,2024-03-17,North,Office Supplies,Notebook Pack,Jody Evans,2,14.04,0.0,28.08
+508473,2024-03-09,South,Office Supplies,Notebook Pack,Jacqueline Kelley,1,14.45,0.0,14.45
+508474,2024-03-09,North,Office Supplies,Notebook Pack,Catherine Perkins,2,12.76,0.0,25.52
+508475,2024-03-11,Central,Office Supplies,Notebook Pack,Scott Roberts,3,11.98,0.0,35.94
+508476,2024-03-14,East,Office Supplies,Notebook Pack,Catherine Perkins,2,9.25,0.0,18.5
+508477,2024-03-06,West,Office Supplies,Notebook Pack,Ronald Martinez,2,5.05,0.0,10.1
+508478,2024-03-02,West,Office Supplies,Notebook Pack,Ronald Martinez,1,14.48,0.0,14.48
+508479,2024-03-05,North,Office Supplies,Notebook Pack,Benjamin Davis,2,13.9,0.0,27.8
+508480,2024-03-29,East,Office Supplies,Notebook Pack,Jacqueline Kelley,1,14.11,0.0,14.11
+508481,2024-03-29,West,Office Supplies,Notebook Pack,Anthony Harris,1,13.52,0.0,13.52
+508482,2024-03-11,East,Office Supplies,Notebook Pack,Joshua Diaz,1,7.66,0.0,7.66
+508483,2024-03-27,South,Office Supplies,Notebook Pack,Benjamin Davis,1,11.47,0.15,9.75
+508484,2024-03-11,Central,Office Supplies,Notebook Pack,Jacqueline Kelley,5,10.16,0.05,48.26
+508485,2024-03-12,East,Office Supplies,Notebook Pack,Benjamin Davis,3,13.28,0.0,39.84
+508486,2024-03-02,North,Office Supplies,Notebook Pack,Anthony Harris,4,5.1,0.0,20.4
+508487,2024-03-08,Central,Office Supplies,Notebook Pack,Chris Curtis,1,5.71,0.0,5.71
+508488,2024-03-24,East,Office Supplies,Notebook Pack,Scott Roberts,4,8.15,0.0,32.6
+508489,2024-03-01,West,Office Supplies,Notebook Pack,Catherine Perkins,1,9.43,0.0,9.43
+508490,2024-03-17,Central,Office Supplies,Notebook Pack,Jacqueline Kelley,1,6.36,0.0,6.36
+508491,2024-03-31,South,Office Supplies,Notebook Pack,Jacqueline Kelley,1,9.9,0.0,9.9
+508492,2024-03-26,South,Office Supplies,Notebook Pack,Chris Curtis,5,10.06,0.0,50.3
+508493,2024-03-07,East,Office Supplies,Notebook Pack,Joshua Diaz,3,7.44,0.0,22.32
+508494,2024-03-16,West,Office Supplies,Notebook Pack,Jacqueline Kelley,1,12.81,0.0,12.81
+508495,2024-03-08,South,Office Supplies,Notebook Pack,Bruce Parker,1,8.46,0.0,8.46
+508496,2024-03-04,East,Office Supplies,Notebook Pack,Jacqueline Kelley,3,9.34,0.05,26.62
+508497,2024-03-29,North,Office Supplies,Notebook Pack,Jacqueline Kelley,3,9.77,0.0,29.31
+508498,2024-03-27,East,Office Supplies,Notebook Pack,Jennifer Cherry,1,7.17,0.1,6.45
+508499,2024-03-09,Central,Office Supplies,Notebook Pack,Ronald Martinez,2,12.46,0.0,24.92
+508500,2024-03-08,Central,Office Supplies,Notebook Pack,Jennifer Cherry,5,14.01,0.0,70.05
+508501,2024-03-05,East,Office Supplies,Notebook Pack,Jody Evans,4,6.6,0.05,25.08
+508502,2024-03-03,Central,Office Supplies,Notebook Pack,Jordan Johnson,2,6.2,0.0,12.4
+508503,2024-03-26,North,Office Supplies,Notebook Pack,Bruce Parker,1,7.81,0.0,7.81
+508504,2024-03-11,West,Office Supplies,Notebook Pack,Scott Roberts,1,14.09,0.0,14.09
+508505,2024-03-10,North,Office Supplies,Notebook Pack,Scott Roberts,4,14.48,0.0,57.92
+508506,2024-03-18,East,Office Supplies,Notebook Pack,Mark Meza,2,12.67,0.1,22.81
+508507,2024-03-06,North,Office Supplies,Notebook Pack,Benjamin Davis,1,14.46,0.0,14.46
+508508,2024-03-17,South,Office Supplies,Notebook Pack,Bruce Parker,5,11.98,0.0,59.9
+508509,2024-03-05,West,Office Supplies,Notebook Pack,Jody Evans,1,10.8,0.0,10.8
+508510,2024-03-04,Central,Home & Kitchen,Coffee Maker,Bruce Parker,2,35.78,0.05,67.98
+508511,2024-03-28,East,Home & Kitchen,Coffee Maker,Scott Roberts,1,43.4,0.05,41.23
+508512,2024-03-16,West,Home & Kitchen,Coffee Maker,Benjamin Davis,3,78.65,0.0,235.95
+508513,2024-03-14,North,Home & Kitchen,Coffee Maker,Bruce Parker,4,43.69,0.0,174.76
+508514,2024-03-10,West,Home & Kitchen,Coffee Maker,Benjamin Davis,1,77.35,0.0,77.35
+508515,2024-03-25,West,Home & Kitchen,Coffee Maker,Jody Evans,2,39.29,0.0,78.58
+508516,2024-03-29,North,Home & Kitchen,Coffee Maker,Benjamin Davis,1,30.79,0.0,30.79
+508517,2024-03-11,South,Home & Kitchen,Coffee Maker,Jordan Johnson,3,61.29,0.0,183.87
+508518,2024-03-16,South,Home & Kitchen,Coffee Maker,Jordan Johnson,2,50.24,0.05,95.46
+508519,2024-03-16,Central,Home & Kitchen,Coffee Maker,Anthony Harris,1,71.46,0.0,71.46
+508520,2024-03-17,North,Home & Kitchen,Coffee Maker,Anthony Harris,1,77.71,0.0,77.71
+508521,2024-03-02,Central,Home & Kitchen,Coffee Maker,Scott Roberts,1,35.86,0.1,32.27
+508522,2024-03-10,South,Home & Kitchen,Coffee Maker,Scott Roberts,2,28.19,0.05,53.56
+508523,2024-03-15,South,Home & Kitchen,Coffee Maker,Mark Meza,4,59.53,0.05,226.21
+508524,2024-03-18,Central,Home & Kitchen,Coffee Maker,Joshua Diaz,1,26.72,0.0,26.72
+508525,2024-03-04,North,Home & Kitchen,Coffee Maker,Ronald Martinez,1,54.27,0.0,54.27
+508526,2024-03-16,Central,Home & Kitchen,Coffee Maker,Anthony Harris,2,51.27,0.0,102.54
+508527,2024-03-12,East,Home & Kitchen,Coffee Maker,Ronald Martinez,3,75.83,0.0,227.49
+508528,2024-03-21,East,Home & Kitchen,Coffee Maker,Ronald Martinez,2,59.43,0.0,118.86
+508529,2024-03-24,South,Home & Kitchen,Coffee Maker,Bruce Parker,2,34.85,0.05,66.22
+508530,2024-03-30,West,Home & Kitchen,Coffee Maker,Jacqueline Kelley,1,67.2,0.05,63.84
+508531,2024-03-13,East,Home & Kitchen,Coffee Maker,Chris Curtis,5,66.67,0.0,333.35
+508532,2024-03-03,West,Home & Kitchen,Coffee Maker,Mark Meza,2,37.59,0.05,71.42
+508533,2024-03-25,East,Home & Kitchen,Coffee Maker,Jennifer Cherry,5,25.27,0.0,126.35
+508534,2024-03-26,West,Home & Kitchen,Coffee Maker,Bruce Parker,5,36.69,0.05,174.28
+508535,2024-03-20,North,Home & Kitchen,Coffee Maker,Chris Curtis,1,52.33,0.0,52.33
+508536,2024-03-17,West,Home & Kitchen,Coffee Maker,Jody Evans,3,33.74,0.0,101.22
+508537,2024-03-13,South,Home & Kitchen,Coffee Maker,Bruce Parker,1,39.64,0.1,35.68
+508538,2024-03-03,Central,Home & Kitchen,Coffee Maker,Scott Roberts,1,36.45,0.0,36.45
+508539,2024-03-18,Central,Home & Kitchen,Coffee Maker,Jennifer Cherry,2,79.34,0.0,158.68
+508540,2024-03-23,West,Home & Kitchen,Coffee Maker,Jessica Edwards,4,47.04,0.0,188.16
+508541,2024-03-30,North,Home & Kitchen,Coffee Maker,Jacqueline Kelley,2,74.52,0.0,149.04
+508542,2024-03-06,East,Home & Kitchen,Coffee Maker,Ronald Martinez,1,45.36,0.0,45.36
+508543,2024-03-29,Central,Home & Kitchen,Coffee Maker,Jacqueline Kelley,4,42.11,0.0,168.44
+508544,2024-03-18,North,Home & Kitchen,Coffee Maker,Anthony Harris,2,32.02,0.0,64.04
+508545,2024-03-26,West,Home & Kitchen,Coffee Maker,Benjamin Davis,2,54.96,0.0,109.92
+508546,2024-03-08,East,Home & Kitchen,Coffee Maker,Bruce Parker,1,62.5,0.05,59.38
+508547,2024-03-01,South,Home & Kitchen,Coffee Maker,Jody Evans,4,43.84,0.0,175.36
+508548,2024-03-30,South,Home & Kitchen,Coffee Maker,Chris Curtis,4,75.89,0.0,303.56
+508549,2024-03-06,North,Home & Kitchen,Coffee Maker,Jody Evans,2,42.48,0.0,84.96
+508550,2024-03-09,Central,Home & Kitchen,Coffee Maker,Scott Roberts,2,34.98,0.1,62.96
+508551,2024-03-01,South,Home & Kitchen,Coffee Maker,Chris Curtis,1,57.32,0.0,57.32
+508552,2024-03-11,South,Home & Kitchen,Coffee Maker,Jacqueline Kelley,1,60.73,0.05,57.69
+508553,2024-03-12,West,Home & Kitchen,Coffee Maker,Jennifer Cherry,1,26.36,0.05,25.04
+508554,2024-03-04,East,Home & Kitchen,Coffee Maker,Scott Roberts,4,52.5,0.1,189.0
+508555,2024-03-08,South,Home & Kitchen,Coffee Maker,Chris Curtis,1,73.96,0.05,70.26
+508556,2024-03-14,West,Home & Kitchen,Coffee Maker,Scott Roberts,3,26.34,0.15,67.17
+508557,2024-03-30,North,Home & Kitchen,Coffee Maker,Anthony Harris,3,66.96,0.0,200.88
+508558,2024-03-02,East,Home & Kitchen,Coffee Maker,Ronald Martinez,1,66.43,0.0,66.43
+508559,2024-03-03,North,Home & Kitchen,Coffee Maker,Jody Evans,2,43.77,0.0,87.54
+508560,2024-03-25,East,Home & Kitchen,Coffee Maker,Jennifer Cherry,1,56.17,0.0,56.17
+508561,2024-03-09,Central,Home & Kitchen,Coffee Maker,Ronald Martinez,3,73.73,0.05,210.13
+508562,2024-03-07,West,Home & Kitchen,Coffee Maker,Scott Roberts,5,44.03,0.15,187.13
+508563,2024-03-03,West,Home & Kitchen,Coffee Maker,Jacqueline Kelley,3,38.0,0.05,108.3
+508564,2024-03-21,Central,Home & Kitchen,Coffee Maker,Mark Meza,2,45.04,0.0,90.08
+508565,2024-03-01,West,Home & Kitchen,Coffee Maker,Benjamin Davis,2,36.34,0.0,72.68
+508566,2024-03-02,West,Home & Kitchen,Coffee Maker,Catherine Perkins,1,34.42,0.05,32.7
+508567,2024-03-01,West,Home & Kitchen,Coffee Maker,Jacqueline Kelley,3,63.26,0.15,161.31
+508568,2024-03-02,Central,Home & Kitchen,Coffee Maker,Jody Evans,1,32.58,0.0,32.58
+508569,2024-03-29,East,Home & Kitchen,Coffee Maker,Chris Curtis,1,39.58,0.05,37.6
+508570,2024-03-24,East,Home & Kitchen,Coffee Maker,Mark Meza,2,34.45,0.0,68.9
+508571,2024-03-01,South,Home & Kitchen,Coffee Maker,Bruce Parker,4,73.16,0.0,292.64
+508572,2024-03-09,Central,Home & Kitchen,Coffee Maker,Jody Evans,3,68.25,0.1,184.28
+508573,2024-03-03,North,Home & Kitchen,Coffee Maker,Jordan Johnson,1,78.1,0.05,74.19
+508574,2024-03-28,South,Home & Kitchen,Air Fryer,Mark Meza,3,54.76,0.0,164.28
+508575,2024-03-04,Central,Home & Kitchen,Air Fryer,Jody Evans,3,98.03,0.0,294.09
+508576,2024-03-07,South,Home & Kitchen,Air Fryer,Mark Meza,4,86.15,0.0,344.6
+508577,2024-03-01,West,Home & Kitchen,Air Fryer,Joshua Diaz,4,95.63,0.0,382.52
+508578,2024-03-19,Central,Home & Kitchen,Air Fryer,Anthony Harris,3,41.21,0.0,123.63
+508579,2024-03-16,North,Home & Kitchen,Air Fryer,Catherine Perkins,3,113.83,0.0,341.49
+508580,2024-03-11,North,Home & Kitchen,Air Fryer,Joshua Diaz,1,42.72,0.0,42.72
+508581,2024-03-04,North,Home & Kitchen,Air Fryer,Anthony Harris,3,43.29,0.0,129.87
+508582,2024-03-14,East,Home & Kitchen,Air Fryer,Jessica Edwards,2,123.99,0.0,247.98
+508583,2024-03-21,Central,Home & Kitchen,Air Fryer,Jacqueline Kelley,3,92.97,0.05,264.96
+508584,2024-03-16,Central,Home & Kitchen,Air Fryer,Jacqueline Kelley,1,108.44,0.05,103.02
+508585,2024-03-27,West,Home & Kitchen,Air Fryer,Jennifer Cherry,1,49.31,0.0,49.31
+508586,2024-03-30,West,Home & Kitchen,Air Fryer,Catherine Perkins,1,117.75,0.0,117.75
+508587,2024-03-01,North,Home & Kitchen,Air Fryer,Ronald Martinez,2,129.07,0.0,258.14
+508588,2024-03-15,North,Home & Kitchen,Air Fryer,Bruce Parker,1,125.87,0.05,119.58
+508589,2024-03-01,North,Home & Kitchen,Air Fryer,Bruce Parker,2,124.12,0.05,235.83
+508590,2024-03-21,West,Home & Kitchen,Air Fryer,Mark Meza,2,61.47,0.1,110.65
+508591,2024-03-06,North,Home & Kitchen,Air Fryer,Jordan Johnson,2,121.28,0.0,242.56
+508592,2024-03-27,South,Home & Kitchen,Air Fryer,Bruce Parker,3,114.75,0.0,344.25
+508593,2024-03-18,South,Home & Kitchen,Air Fryer,Jennifer Cherry,1,112.86,0.0,112.86
+508594,2024-03-07,Central,Home & Kitchen,Air Fryer,Anthony Harris,2,80.4,0.0,160.8
+508595,2024-03-14,West,Home & Kitchen,Air Fryer,Scott Roberts,4,69.19,0.0,276.76
+508596,2024-03-04,North,Home & Kitchen,Air Fryer,Ronald Martinez,4,55.5,0.0,222.0
+508597,2024-03-20,Central,Home & Kitchen,Air Fryer,Anthony Harris,1,94.67,0.0,94.67
+508598,2024-03-02,North,Home & Kitchen,Air Fryer,Jordan Johnson,1,62.48,0.1,56.23
+508599,2024-03-02,South,Home & Kitchen,Air Fryer,Benjamin Davis,1,58.07,0.1,52.26
+508600,2024-03-27,South,Home & Kitchen,Air Fryer,Benjamin Davis,5,106.13,0.0,530.65
+508601,2024-03-07,South,Home & Kitchen,Air Fryer,Jennifer Cherry,1,122.1,0.1,109.89
+508602,2024-03-08,Central,Home & Kitchen,Air Fryer,Mark Meza,1,43.84,0.0,43.84
+508603,2024-03-24,South,Home & Kitchen,Air Fryer,Scott Roberts,1,89.36,0.0,89.36
+508604,2024-03-13,South,Home & Kitchen,Air Fryer,Benjamin Davis,4,69.77,0.05,265.13
+508605,2024-03-22,South,Home & Kitchen,Air Fryer,Anthony Harris,2,58.71,0.1,105.68
+508606,2024-03-27,South,Home & Kitchen,Air Fryer,Bruce Parker,3,64.39,0.1,173.85
+508607,2024-03-13,South,Home & Kitchen,Air Fryer,Joshua Diaz,4,109.09,0.0,436.36
+508608,2024-03-05,East,Home & Kitchen,Air Fryer,Benjamin Davis,2,101.96,0.0,203.92
+508609,2024-03-03,South,Home & Kitchen,Air Fryer,Joshua Diaz,3,73.15,0.0,219.45
+508610,2024-03-28,Central,Home & Kitchen,Air Fryer,Bruce Parker,5,104.75,0.1,471.38
+508611,2024-03-12,Central,Home & Kitchen,Air Fryer,Anthony Harris,2,55.5,0.0,111.0
+508612,2024-03-06,East,Home & Kitchen,Air Fryer,Jennifer Cherry,3,101.07,0.0,303.21
+508613,2024-03-30,South,Home & Kitchen,Air Fryer,Benjamin Davis,2,53.13,0.0,106.26
+508614,2024-03-30,South,Home & Kitchen,Air Fryer,Anthony Harris,1,61.35,0.0,61.35
+508615,2024-03-31,East,Home & Kitchen,Air Fryer,Benjamin Davis,1,49.23,0.0,49.23
+508616,2024-03-23,North,Home & Kitchen,Air Fryer,Mark Meza,1,106.05,0.1,95.44
+508617,2024-03-23,West,Home & Kitchen,Air Fryer,Bruce Parker,3,73.3,0.15,186.91
+508618,2024-03-08,Central,Home & Kitchen,Air Fryer,Anthony Harris,3,42.99,0.0,128.97
+508619,2024-03-08,South,Home & Kitchen,Air Fryer,Bruce Parker,1,40.31,0.0,40.31
+508620,2024-03-17,West,Home & Kitchen,Air Fryer,Jennifer Cherry,2,55.84,0.0,111.68
+508621,2024-03-14,Central,Home & Kitchen,Air Fryer,Jordan Johnson,1,115.05,0.0,115.05
+508622,2024-03-29,South,Home & Kitchen,Air Fryer,Jacqueline Kelley,1,43.44,0.0,43.44
+508623,2024-03-01,South,Home & Kitchen,Air Fryer,Mark Meza,2,116.17,0.0,232.34
+508624,2024-03-13,North,Home & Kitchen,Air Fryer,Scott Roberts,3,42.33,0.1,114.29
+508625,2024-03-10,Central,Home & Kitchen,Air Fryer,Joshua Diaz,1,129.53,0.0,129.53
+508626,2024-03-22,West,Home & Kitchen,Air Fryer,Jody Evans,2,45.18,0.0,90.36
+508627,2024-03-09,West,Home & Kitchen,Air Fryer,Jessica Edwards,2,60.25,0.1,108.45
+508628,2024-03-12,East,Home & Kitchen,Air Fryer,Bruce Parker,1,78.79,0.0,78.79

@@ -1,0 +1,7 @@
+pandas==3.0.2
+numpy==2.4.4
+plotly==6.8.0
+dash==4.2.0
+dash-bootstrap-components
+Faker
+openpyxl
